@@ -8,7 +8,7 @@
     "domain": "https://www.isct.ac.jp/",
     "admissionUrl": "https://admissions.isct.ac.jp/en",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:26:13.855966+00:00"
+    "lastCrawledAt": "2026-12-02T13:34:41.825783+00:00"
   },
   {
     "tier": "T2",
@@ -18,7 +18,7 @@
     "domain": "https://www.hit-u.ac.jp/",
     "admissionUrl": "http://international.hit-u.ac.jp/index.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:26:29.814689+00:00"
+    "lastCrawledAt": "2026-12-02T13:34:56.202606+00:00"
   },
   {
     "tier": "T2",
@@ -28,7 +28,7 @@
     "domain": "https://www.osaka-u.ac.jp/",
     "admissionUrl": "https://www.osaka-u.ac.jp/ja/admissions",
     "crawlStatus": "links_only",
-    "lastCrawledAt": "2026-12-01T06:27:01.278147+00:00"
+    "lastCrawledAt": "2026-12-02T13:35:23.559978+00:00"
   },
   {
     "tier": "T2",
@@ -38,7 +38,7 @@
     "domain": "https://www.waseda.jp/",
     "admissionUrl": "https://www.waseda.jp/top/admissions",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:27:11.407330+00:00"
+    "lastCrawledAt": "2026-12-02T13:35:33.060377+00:00"
   },
   {
     "tier": "T2",
@@ -48,7 +48,7 @@
     "domain": "https://www.keio.ac.jp/",
     "admissionUrl": "https://www.keio.ac.jp/ja/admissions/faculty/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:27:36.440313+00:00"
+    "lastCrawledAt": "2026-12-02T13:35:54.747488+00:00"
   },
   {
     "tier": "T3",
@@ -58,7 +58,7 @@
     "domain": "https://www.tohoku.ac.jp/",
     "admissionUrl": "https://www.tohoku.ac.jp/en/admissions/admission_undergraduate.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:27:51.264056+00:00"
+    "lastCrawledAt": "2026-12-02T13:36:09.031999+00:00"
   },
   {
     "tier": "T3",
@@ -68,7 +68,7 @@
     "domain": "https://www.nagoya-u.ac.jp/",
     "admissionUrl": "https://www.nagoya-u.ac.jp/admissions/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:28:28.663972+00:00"
+    "lastCrawledAt": "2026-12-02T13:36:45.114813+00:00"
   },
   {
     "tier": "T3",
@@ -78,7 +78,7 @@
     "domain": "https://www.kyushu-u.ac.jp/",
     "admissionUrl": "https://www.kyushu-u.ac.jp/ja/admission/entrance/requirements",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:28:52.425159+00:00"
+    "lastCrawledAt": "2026-12-02T13:37:04.904034+00:00"
   },
   {
     "tier": "T3",
@@ -88,7 +88,7 @@
     "domain": "https://www.hokudai.ac.jp/",
     "admissionUrl": "https://www.hokudai.ac.jp/admission/faculty/ao/pastproblem.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:29:25.502569+00:00"
+    "lastCrawledAt": "2026-12-02T13:37:35.323986+00:00"
   },
   {
     "tier": "T3",
@@ -98,7 +98,7 @@
     "domain": "https://www.kobe-u.ac.jp/",
     "admissionUrl": "https://www.kobe-u.ac.jp/en/about/disclosure/international-activities/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:29:50.556078+00:00"
+    "lastCrawledAt": "2026-12-02T13:37:58.439901+00:00"
   },
   {
     "tier": "T3",
@@ -108,7 +108,7 @@
     "domain": "https://www.sophia.ac.jp/",
     "admissionUrl": null,
     "crawlStatus": "no_candidates",
-    "lastCrawledAt": "2026-12-01T06:30:24.638570+00:00"
+    "lastCrawledAt": "2026-12-02T13:38:29.213215+00:00"
   },
   {
     "tier": "T3",
@@ -119,7 +119,7 @@
     "domain": "https://www.icu.ac.jp/",
     "admissionUrl": "https://www.icu.ac.jp/admissions/undergraduate/exam/eju/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:30:26.048955+00:00"
+    "lastCrawledAt": "2026-12-02T13:38:30.364833+00:00"
   },
   {
     "tier": "T4",
@@ -129,7 +129,7 @@
     "domain": "https://www.tsukuba.ac.jp/",
     "admissionUrl": "https://www.tsukuba.ac.jp/admission/graduate-overview/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:30:48.653382+00:00"
+    "lastCrawledAt": "2026-12-02T13:38:52.681923+00:00"
   },
   {
     "tier": "T4",
@@ -139,7 +139,7 @@
     "domain": "https://www.yokohama-nu.ac.jp/",
     "admissionUrl": null,
     "crawlStatus": "fetch_failed",
-    "lastCrawledAt": "2026-12-01T06:31:13.519061+00:00"
+    "lastCrawledAt": "2026-12-02T13:39:14.711608+00:00"
   },
   {
     "tier": "T4",
@@ -149,7 +149,7 @@
     "domain": "https://www.chiba-u.ac.jp/",
     "admissionUrl": null,
     "crawlStatus": "fetch_failed",
-    "lastCrawledAt": "2026-12-01T06:31:14.137218+00:00"
+    "lastCrawledAt": "2026-12-02T13:39:15.429646+00:00"
   },
   {
     "tier": "T4",
@@ -159,7 +159,7 @@
     "domain": "https://www.tus.ac.jp/",
     "admissionUrl": "https://www.tus.ac.jp/admissions/university/list/foreignstudents/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:31:16.414903+00:00"
+    "lastCrawledAt": "2026-12-02T13:39:16.911964+00:00"
   },
   {
     "tier": "T4",
@@ -169,7 +169,7 @@
     "domain": "https://www.meiji.ac.jp/",
     "admissionUrl": "https://www.meiji.ac.jp/cip/student_support/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:31:37.020645+00:00"
+    "lastCrawledAt": "2026-12-02T13:39:34.934994+00:00"
   },
   {
     "tier": "T5",
@@ -179,7 +179,7 @@
     "domain": "https://www.u-ec.ac.jp/",
     "admissionUrl": null,
     "crawlStatus": "fetch_failed",
-    "lastCrawledAt": "2026-12-01T06:31:56.222002+00:00"
+    "lastCrawledAt": "2026-12-02T13:39:52.793316+00:00"
   },
   {
     "tier": "T5",
@@ -189,7 +189,7 @@
     "domain": "https://www.tuat.ac.jp/",
     "admissionUrl": "https://www.tuat.ac.jp/admission/nyushi_gakubu/youkou/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:31:56.850779+00:00"
+    "lastCrawledAt": "2026-12-02T13:39:53.415649+00:00"
   },
   {
     "tier": "T5",
@@ -199,7 +199,7 @@
     "domain": "https://www.nitech.ac.jp/",
     "admissionUrl": "https://www.nitech.ac.jp/examination/sokuhou/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:32:25.833562+00:00"
+    "lastCrawledAt": "2026-12-02T13:40:20.326301+00:00"
   },
   {
     "tier": "T5",
@@ -209,7 +209,7 @@
     "domain": "https://www.kit.ac.jp/",
     "admissionUrl": "https://www.kit.ac.jp/test_index/school_news/undergraduate/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:32:53.245459+00:00"
+    "lastCrawledAt": "2026-12-02T13:40:44.005209+00:00"
   },
   {
     "tier": "T5",
@@ -219,7 +219,7 @@
     "domain": "https://www.hiroshima-u.ac.jp/",
     "admissionUrl": "https://www.hiroshima-u.ac.jp/news/99246",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:33:53.313121+00:00"
+    "lastCrawledAt": "2026-12-02T13:41:39.357208+00:00"
   },
   {
     "tier": "T5",
@@ -229,7 +229,7 @@
     "domain": "https://www.okayama-u.ac.jp/",
     "admissionUrl": "https://www.okayama-u.ac.jp/tp/admission_news/admission_news.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:34:10.086172+00:00"
+    "lastCrawledAt": "2026-12-02T13:41:57.933884+00:00"
   },
   {
     "tier": "T5",
@@ -239,7 +239,7 @@
     "domain": "https://www.kanazawa-u.ac.jp/",
     "admissionUrl": "https://www.kanazawa-u.ac.jp/admission/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:34:38.810482+00:00"
+    "lastCrawledAt": "2026-12-02T13:42:22.293166+00:00"
   },
   {
     "tier": "T5",
@@ -249,7 +249,7 @@
     "domain": "https://www.aoyama.ac.jp/",
     "admissionUrl": "https://www.aoyama.ac.jp/international/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:35:11.860420+00:00"
+    "lastCrawledAt": "2026-12-02T13:42:51.261520+00:00"
   },
   {
     "tier": "T5",
@@ -259,7 +259,7 @@
     "domain": "https://www.rikkyo.ac.jp/",
     "admissionUrl": "https://www.rikkyo.ac.jp/admissions/index.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:35:42.231591+00:00"
+    "lastCrawledAt": "2026-12-02T13:43:17.104305+00:00"
   },
   {
     "tier": "T5",
@@ -269,7 +269,7 @@
     "domain": "https://www.chuo-u.ac.jp/",
     "admissionUrl": "https://www.chuo-u.ac.jp/international/inbound/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:36:02.549298+00:00"
+    "lastCrawledAt": "2026-12-02T13:43:35.439345+00:00"
   },
   {
     "tier": "T5",
@@ -279,7 +279,7 @@
     "domain": "https://www.hosei.ac.jp/",
     "admissionUrl": "http://nyushi.hosei.ac.jp/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:36:32.666038+00:00"
+    "lastCrawledAt": "2026-12-02T13:44:01.583619+00:00"
   },
   {
     "tier": "T5",
@@ -289,7 +289,7 @@
     "domain": "https://www.doshisha.ac.jp/",
     "admissionUrl": "https://www.doshisha.ac.jp/admissions_undergrad/index.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:37:00.345133+00:00"
+    "lastCrawledAt": "2026-12-02T13:44:24.285962+00:00"
   },
   {
     "tier": "T5",
@@ -299,7 +299,7 @@
     "domain": "https://www.ritsumei.ac.jp/",
     "admissionUrl": "https://admission.ritsumei.ac.jp/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:37:29.036577+00:00"
+    "lastCrawledAt": "2026-12-02T13:44:49.096511+00:00"
   },
   {
     "tier": "T6",
@@ -309,7 +309,7 @@
     "domain": "https://www.saitama-u.ac.jp/",
     "admissionUrl": "https://www.saitama-u.ac.jp/entrance/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:38:04.693214+00:00"
+    "lastCrawledAt": "2026-12-02T13:45:19.973525+00:00"
   },
   {
     "tier": "T6",
@@ -319,7 +319,7 @@
     "domain": "https://www.shizuoka.ac.jp/",
     "admissionUrl": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:38:29.682427+00:00"
+    "lastCrawledAt": "2026-12-02T13:45:44.087547+00:00"
   },
   {
     "tier": "T6",
@@ -329,7 +329,7 @@
     "domain": "https://www.niigata-u.ac.jp/",
     "admissionUrl": "https://www.niigata-u.ac.jp/admissions/faculty/modification/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:38:57.282834+00:00"
+    "lastCrawledAt": "2026-12-02T13:46:08.076521+00:00"
   },
   {
     "tier": "T6",
@@ -339,7 +339,7 @@
     "domain": "https://www.shinshu-u.ac.jp/",
     "admissionUrl": "https://www.shinshu-u.ac.jp/admission/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:39:30.129238+00:00"
+    "lastCrawledAt": "2026-12-02T13:46:36.100590+00:00"
   },
   {
     "tier": "T6",
@@ -349,7 +349,7 @@
     "domain": "https://www.kumamoto-u.ac.jp/",
     "admissionUrl": "https://www.kyoso.kumamoto-u.ac.jp/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:39:57.474387+00:00"
+    "lastCrawledAt": "2026-12-02T13:46:59.787549+00:00"
   },
   {
     "tier": "T6",
@@ -359,7 +359,7 @@
     "domain": "https://www.kyutech.ac.jp/",
     "admissionUrl": "https://www.kyutech.ac.jp/admission",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:40:24.518082+00:00"
+    "lastCrawledAt": "2026-12-02T13:47:22.760740+00:00"
   },
   {
     "tier": "T6",
@@ -369,7 +369,7 @@
     "domain": "https://www.shibaura-it.ac.jp/",
     "admissionUrl": "https://admissions.shibaura-it.ac.jp/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:40:54.525266+00:00"
+    "lastCrawledAt": "2026-12-02T13:47:48.092636+00:00"
   },
   {
     "tier": "T6",
@@ -379,7 +379,7 @@
     "domain": "https://www.gakushuin.ac.jp/",
     "admissionUrl": null,
     "crawlStatus": "no_candidates",
-    "lastCrawledAt": "2026-12-01T06:41:15.899694+00:00"
+    "lastCrawledAt": "2026-12-02T13:48:05.755473+00:00"
   },
   {
     "tier": "T6",
@@ -389,7 +389,7 @@
     "domain": "https://www.kansai-u.ac.jp/",
     "admissionUrl": "https://kansaigradsch.kansai-u.ac.jp/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:41:17.939270+00:00"
+    "lastCrawledAt": "2026-12-02T13:48:07.681258+00:00"
   },
   {
     "tier": "T6",
@@ -399,7 +399,7 @@
     "domain": "https://www.kwansei.ac.jp/",
     "admissionUrl": "https://ciec.kwansei.ac.jp/page/examination-department.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:41:51.160349+00:00"
+    "lastCrawledAt": "2026-12-02T13:48:38.242000+00:00"
   },
   {
     "tier": "T7",
@@ -409,7 +409,7 @@
     "domain": "https://www.utsunomiya-u.ac.jp/",
     "admissionUrl": "https://admission.utsunomiya-u.ac.jp/information/013978.php#013978",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:42:11.747253+00:00"
+    "lastCrawledAt": "2026-12-02T13:48:57.501223+00:00"
   },
   {
     "tier": "T7",
@@ -419,7 +419,7 @@
     "domain": "https://www.ibaraki.ac.jp/",
     "admissionUrl": "https://www.ibaraki.ac.jp/admission/index.html#applicationinfo",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:42:39.332553+00:00"
+    "lastCrawledAt": "2026-12-02T13:49:20.538152+00:00"
   },
   {
     "tier": "T7",
@@ -429,7 +429,7 @@
     "domain": "https://www.gifu-u.ac.jp/",
     "admissionUrl": "https://www.gifu-u.ac.jp/news/admission/2026/11/entry10-15449.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:42:52.404260+00:00"
+    "lastCrawledAt": "2026-12-02T13:49:32.209317+00:00"
   },
   {
     "tier": "T7",
@@ -439,7 +439,7 @@
     "domain": "https://www.mie-u.ac.jp/",
     "admissionUrl": "https://www.mie-u.ac.jp/exam/archive.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:43:21.271403+00:00"
+    "lastCrawledAt": "2026-12-02T13:49:56.810453+00:00"
   },
   {
     "tier": "T7",
@@ -447,9 +447,9 @@
     "nameJa": "山形大学",
     "id": "t7-45",
     "domain": "https://www.yamagata-u.ac.jp/",
-    "admissionUrl": "https://www.yamagata-u.ac.jp/jp/entrance/faculty/subject/",
+    "admissionUrl": "https://www.yamagata-u.ac.jp/jp/entrance/faculty/guidelines/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:43:44.059304+00:00"
+    "lastCrawledAt": "2026-12-02T13:50:19.016557+00:00"
   },
   {
     "tier": "T7",
@@ -459,7 +459,7 @@
     "domain": "https://www.maebashi-it.ac.jp/",
     "admissionUrl": "https://www.maebashi-it.ac.jp/examinee/admission/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:44:21.389125+00:00"
+    "lastCrawledAt": "2026-12-02T13:50:45.886888+00:00"
   },
   {
     "tier": "T7",
@@ -469,7 +469,7 @@
     "domain": "https://www.dendai.ac.jp/",
     "admissionUrl": "https://www.dendai.ac.jp/about/admission/index.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:44:50.664398+00:00"
+    "lastCrawledAt": "2026-12-02T13:51:11.087549+00:00"
   },
   {
     "tier": "T7",
@@ -479,7 +479,7 @@
     "domain": "https://www.kogakuin.ac.jp/",
     "admissionUrl": "https://www.kogakuin.ac.jp/admissions/requirement/application.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:45:48.048264+00:00"
+    "lastCrawledAt": "2026-12-02T13:51:59.198973+00:00"
   },
   {
     "tier": "T7",
@@ -489,7 +489,7 @@
     "domain": "https://www.tcu.ac.jp/",
     "admissionUrl": null,
     "crawlStatus": "fetch_failed",
-    "lastCrawledAt": "2026-12-01T06:46:22.939488+00:00"
+    "lastCrawledAt": "2026-12-02T13:52:29.240318+00:00"
   },
   {
     "tier": "T7",
@@ -499,7 +499,7 @@
     "domain": "https://www.seijo.ac.jp/",
     "admissionUrl": "https://admission.seijo.ac.jp/admission/requirements",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:46:23.870892+00:00"
+    "lastCrawledAt": "2026-12-02T13:52:30.023146+00:00"
   },
   {
     "tier": "T7",
@@ -509,7 +509,7 @@
     "domain": "https://www.nanzan-u.ac.jp/",
     "admissionUrl": "https://www.nanzan-u.ac.jp/admission/ippansenbatsu/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:46:52.555510+00:00"
+    "lastCrawledAt": "2026-12-02T13:52:55.978794+00:00"
   },
   {
     "tier": "T7",
@@ -519,7 +519,7 @@
     "domain": "https://www.toyota-ti.ac.jp/",
     "admissionUrl": "https://www.toyota-ti.ac.jp/admissions/index.html",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:47:19.067924+00:00"
+    "lastCrawledAt": "2026-12-02T13:53:18.921713+00:00"
   },
   {
     "tier": "T8",
@@ -529,7 +529,7 @@
     "domain": "https://www.u-ryukyu.ac.jp/",
     "admissionUrl": null,
     "crawlStatus": "no_candidates",
-    "lastCrawledAt": "2026-12-01T06:47:33.997264+00:00"
+    "lastCrawledAt": "2026-12-02T13:53:32.581194+00:00"
   },
   {
     "tier": "T8",
@@ -539,7 +539,7 @@
     "domain": "https://www.kitami-it.ac.jp/",
     "admissionUrl": "https://www.kitami-it.ac.jp/engineering-graduate/policy/admissions/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:47:37.306977+00:00"
+    "lastCrawledAt": "2026-12-02T13:53:35.103218+00:00"
   },
   {
     "tier": "T8",
@@ -549,7 +549,7 @@
     "domain": "https://www.muroran-it.ac.jp/",
     "admissionUrl": "https://muroran-it.ac.jp/entrance/isee/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:48:04.232381+00:00"
+    "lastCrawledAt": "2026-12-02T13:53:57.112634+00:00"
   },
   {
     "tier": "T8",
@@ -559,7 +559,7 @@
     "domain": "https://www.nihon-u.ac.jp/",
     "admissionUrl": "https://www.nihon-u.ac.jp/admission_info/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:48:35.868709+00:00"
+    "lastCrawledAt": "2026-12-02T13:54:23.221501+00:00"
   },
   {
     "tier": "T8",
@@ -569,7 +569,7 @@
     "domain": "https://www.toyo.ac.jp/",
     "admissionUrl": "https://www.toyo.ac.jp/nyushi/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:48:55.937640+00:00"
+    "lastCrawledAt": "2026-12-02T13:54:37.521818+00:00"
   },
   {
     "tier": "T8",
@@ -579,7 +579,7 @@
     "domain": "https://www.komazawa-u.ac.jp/",
     "admissionUrl": "https://www.komazawa-u.ac.jp/campuslife/foreign-student/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:49:06.858829+00:00"
+    "lastCrawledAt": "2026-12-02T13:54:47.468528+00:00"
   },
   {
     "tier": "T8",
@@ -589,7 +589,7 @@
     "domain": "https://www.senshu-u.ac.jp/",
     "admissionUrl": "https://www.senshu-u.ac.jp/admission/admiss_info.html",
     "crawlStatus": "links_only",
-    "lastCrawledAt": "2026-12-01T06:49:38.091087+00:00"
+    "lastCrawledAt": "2026-12-02T13:55:12.497558+00:00"
   },
   {
     "tier": "T8",
@@ -599,7 +599,7 @@
     "domain": "https://www.kyoto-su.ac.jp/",
     "admissionUrl": "https://www.kyoto-su.ac.jp/admissions/exam/nagare/download/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:49:43.345138+00:00"
+    "lastCrawledAt": "2026-12-02T13:55:17.172794+00:00"
   },
   {
     "tier": "T8",
@@ -609,7 +609,7 @@
     "domain": "https://www.kindai.ac.jp/",
     "admissionUrl": "https://www.kindai.ac.jp/campus-life/guide/ceremony/entrance/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:50:37.987051+00:00"
+    "lastCrawledAt": "2026-12-02T13:55:55.641347+00:00"
   },
   {
     "tier": "T8",
@@ -619,7 +619,7 @@
     "domain": "https://www.konan-u.ac.jp/",
     "admissionUrl": "https://ch.konan-u.ac.jp/admission/request/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:51:00.619601+00:00"
+    "lastCrawledAt": "2026-12-02T13:56:21.016031+00:00"
   },
   {
     "tier": "T8",
@@ -629,6 +629,6 @@
     "domain": "https://www.ryukoku.ac.jp/",
     "admissionUrl": "https://www.ryukoku.ac.jp/admission/nyushi/",
     "crawlStatus": "extracted",
-    "lastCrawledAt": "2026-12-01T06:51:33.337708+00:00"
+    "lastCrawledAt": "2026-12-02T13:56:50.570255+00:00"
   }
 ]
