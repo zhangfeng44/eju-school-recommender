@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-20T20:12:00.037324+00:00",
-  "updatedAtLocal": "2026-12-21 04:12:00",
+  "updatedAt": "2026-12-21T23:12:46.206268+00:00",
+  "updatedAtLocal": "2026-12-22 07:12:46",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 63,
-    "extracted": 55,
+    "extracted": 54,
     "linksOnly": 2,
-    "failed": 6,
-    "withPdf": 49,
-    "withPdfParsed": 30,
+    "failed": 7,
+    "withPdf": 48,
+    "withPdfParsed": 29,
     "withScores": 13
   },
   "schools": [
@@ -18,7 +18,7 @@
       "name": "东京科学大学",
       "nameJa": "東京科学大学",
       "domain": "https://www.isct.ac.jp/",
-      "checkedAt": "2026-12-20T19:47:28.844859+00:00",
+      "checkedAt": "2026-12-21T22:50:20.580505+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -116,7 +116,7 @@
       "name": "一桥大学",
       "nameJa": "一橋大学",
       "domain": "https://www.hit-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:47:43.737975+00:00",
+      "checkedAt": "2026-12-21T22:50:33.646855+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -221,7 +221,7 @@
       "name": "大阪大学",
       "nameJa": "大阪大学",
       "domain": "https://www.osaka-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:48:43.323532+00:00",
+      "checkedAt": "2026-12-21T22:51:08.682090+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -284,7 +284,7 @@
       "name": "早稻田大学",
       "nameJa": "早稲田大学",
       "domain": "https://www.waseda.jp/",
-      "checkedAt": "2026-12-20T19:48:52.529041+00:00",
+      "checkedAt": "2026-12-21T22:51:17.142149+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -416,7 +416,7 @@
       "name": "庆应义塾大学",
       "nameJa": "慶應義塾大学",
       "domain": "https://www.keio.ac.jp/",
-      "checkedAt": "2026-12-20T19:49:14.811779+00:00",
+      "checkedAt": "2026-12-21T22:51:39.272046+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -544,7 +544,7 @@
       "name": "东北大学",
       "nameJa": "東北大学",
       "domain": "https://www.tohoku.ac.jp/",
-      "checkedAt": "2026-12-20T19:49:29.082266+00:00",
+      "checkedAt": "2026-12-21T22:51:53.497284+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -725,7 +725,7 @@
       "name": "名古屋大学",
       "nameJa": "名古屋大学",
       "domain": "https://www.nagoya-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:50:01.702482+00:00",
+      "checkedAt": "2026-12-21T22:52:22.674778+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -856,7 +856,7 @@
       "name": "九州大学",
       "nameJa": "九州大学",
       "domain": "https://www.kyushu-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:50:28.673853+00:00",
+      "checkedAt": "2026-12-21T22:52:41.270155+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1050,7 +1050,7 @@
       "name": "北海道大学",
       "nameJa": "北海道大学",
       "domain": "https://www.hokudai.ac.jp/",
-      "checkedAt": "2026-12-20T19:51:01.863190+00:00",
+      "checkedAt": "2026-12-21T22:53:11.236727+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1244,7 +1244,7 @@
       "name": "神户大学",
       "nameJa": "神戸大学",
       "domain": "https://www.kobe-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:51:25.825661+00:00",
+      "checkedAt": "2026-12-21T22:53:32.035881+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1430,7 +1430,7 @@
       "name": "上智大学",
       "nameJa": "上智大学",
       "domain": "https://www.sophia.ac.jp/",
-      "checkedAt": "2026-12-20T19:51:55.428117+00:00",
+      "checkedAt": "2026-12-21T22:53:58.684277+00:00",
       "status": "no_candidates",
       "topLinks": [],
       "candidatePages": [],
@@ -1456,7 +1456,7 @@
       "name": "国际基督教大学",
       "nameJa": "国際基督教大学",
       "domain": "https://www.icu.ac.jp/",
-      "checkedAt": "2026-12-20T19:51:56.729734+00:00",
+      "checkedAt": "2026-12-21T22:53:59.879089+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1467,11 +1467,6 @@
         {
           "url": "https://www.icu.ac.jp/admissions/undergraduate/news/20261217.html",
           "text": "2027年度入試の出願を1/6より開始します",
-          "score": 9
-        },
-        {
-          "url": "https://www.icu.ac.jp/admissions/gs/news/20261113.html",
-          "text": "大学院4月入学秋季選考出願受付中",
           "score": 9
         },
         {
@@ -1531,6 +1526,11 @@
         },
         {
           "url": "https://www.icu.ac.jp/admissions/undergraduate/exam/general/?banner=top",
+          "text": "",
+          "score": 3
+        },
+        {
+          "url": "https://www.icu.ac.jp/admissions/finance/?banner=top",
           "text": "",
           "score": 3
         }
@@ -1647,7 +1647,7 @@
       "name": "筑波大学",
       "nameJa": "筑波大学",
       "domain": "https://www.tsukuba.ac.jp/",
-      "checkedAt": "2026-12-20T19:52:15.713576+00:00",
+      "checkedAt": "2026-12-21T22:54:20.694762+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1834,7 +1834,7 @@
       "name": "横滨国立大学",
       "nameJa": "横浜国立大学",
       "domain": "https://www.yokohama-nu.ac.jp/",
-      "checkedAt": "2026-12-20T19:52:37.914019+00:00",
+      "checkedAt": "2026-12-21T22:54:41.422509+00:00",
       "status": "fetch_failed",
       "topLinks": [],
       "candidatePages": [],
@@ -1862,7 +1862,7 @@
       "name": "千叶大学",
       "nameJa": "千葉大学",
       "domain": "https://www.chiba-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:52:38.666649+00:00",
+      "checkedAt": "2026-12-21T22:54:42.134118+00:00",
       "status": "fetch_failed",
       "topLinks": [],
       "candidatePages": [],
@@ -1890,7 +1890,7 @@
       "name": "东京理科大学",
       "nameJa": "東京理科大学",
       "domain": "https://www.tus.ac.jp/",
-      "checkedAt": "2026-12-20T19:52:40.118724+00:00",
+      "checkedAt": "2026-12-21T22:54:43.677641+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2072,7 +2072,7 @@
       "name": "明治大学",
       "nameJa": "明治大学",
       "domain": "https://www.meiji.ac.jp/",
-      "checkedAt": "2026-12-20T19:52:57.975585+00:00",
+      "checkedAt": "2026-12-21T22:55:02.278173+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2213,7 +2213,7 @@
       "name": "电气通信大学",
       "nameJa": "電気通信大学",
       "domain": "https://www.u-ec.ac.jp/",
-      "checkedAt": "2026-12-20T19:53:14.334880+00:00",
+      "checkedAt": "2026-12-21T22:55:18.814260+00:00",
       "status": "fetch_failed",
       "topLinks": [],
       "candidatePages": [],
@@ -2241,7 +2241,7 @@
       "name": "东京农工大学",
       "nameJa": "東京農工大学",
       "domain": "https://www.tuat.ac.jp/",
-      "checkedAt": "2026-12-20T19:53:15.065951+00:00",
+      "checkedAt": "2026-12-21T22:55:19.527468+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2255,11 +2255,6 @@
           "score": 6
         },
         {
-          "url": "https://www.tuat-flourish.jp/topics/info/3709/",
-          "text": "【募集】令和9(2027)年4月入学者対象「次世代研究者挑戦的研究プログラム(FL-SPRING)」早期選考について",
-          "score": 6
-        },
-        {
           "url": "https://www.tuat.ac.jp/international/",
           "text": "国際交流",
           "score": 3
@@ -2267,6 +2262,11 @@
         {
           "url": "https://www.tuat.ac.jp/outline/disclosure/naming_rights/",
           "text": "TOPICS ネーミングライツのご案内 本学の施設に愛称等を付けていただくネーミングライツパートナーを募集しています。",
+          "score": 3
+        },
+        {
+          "url": "https://www.tuat-flourish.jp/topics/info/4067/",
+          "text": "【募集】令和9年(2027年)春採用「次世代研究者挑戦的研究プログラム(FL-SPRING)」について",
           "score": 3
         },
         {
@@ -2430,7 +2430,7 @@
       "name": "名古屋工业大学",
       "nameJa": "名古屋工業大学",
       "domain": "https://www.nitech.ac.jp/",
-      "checkedAt": "2026-12-20T19:53:43.576016+00:00",
+      "checkedAt": "2026-12-21T22:55:44.058521+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2603,7 +2603,7 @@
       "name": "京都工艺纤维大学",
       "nameJa": "京都工芸繊維大学",
       "domain": "https://www.kit.ac.jp/",
-      "checkedAt": "2026-12-20T19:54:08.476499+00:00",
+      "checkedAt": "2026-12-21T22:56:06.555769+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2797,7 +2797,7 @@
       "name": "广岛大学",
       "nameJa": "広島大学",
       "domain": "https://www.hiroshima-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:55:04.444466+00:00",
+      "checkedAt": "2026-12-21T22:56:59.964633+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2981,7 +2981,7 @@
       "name": "冈山大学",
       "nameJa": "岡山大学",
       "domain": "https://www.okayama-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:55:25.039824+00:00",
+      "checkedAt": "2026-12-21T22:57:14.306465+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3123,7 +3123,7 @@
       "name": "金泽大学",
       "nameJa": "金沢大学",
       "domain": "https://www.kanazawa-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:55:48.352327+00:00",
+      "checkedAt": "2026-12-21T22:57:36.921447+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3132,13 +3132,13 @@
           "score": 6
         },
         {
-          "url": "https://www.kanazawa-u.ac.jp/admission/forexaminees",
-          "text": "掲載日 2026 年 11 月 27 日 令和９年度特別選抜入試当日臨時バス（12月５日）について",
-          "score": 6
-        },
-        {
           "url": "https://www.kanazawa-u.ac.jp/admission/",
           "text": "Admission⼊試情報・高大院接続",
+          "score": 3
+        },
+        {
+          "url": "https://knzwls.w3.kanazawa-u.ac.jp/houmu/",
+          "text": "掲載日 2026 年 12 月 21 日 令和９（2027）年度金沢大学法科大学院入学試験（C日程）合格者発表",
           "score": 3
         },
         {
@@ -3152,6 +3152,11 @@
           "score": 3
         },
         {
+          "url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/12/261221_re.pdf",
+          "text": "治療を頑張る子どもたちをアートで応援 金沢大学附属病院と金沢美術工芸大学が 小児科病棟でキッズデザインプロジェクト実施",
+          "score": 2
+        },
+        {
           "url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/12/20261217.pdf",
           "text": "脳波の「振動の速さ」が、少し先の「波の大きさ」を予測する手がかりに ― 健康な成人２９人の安静時の脳波で確認 ―",
           "score": 2
@@ -3159,11 +3164,6 @@
         {
           "url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/12/261217.pdf",
           "text": "金沢大学コンテスト 第9 回日本数学A-lympiad 受賞チーム決定！",
-          "score": 2
-        },
-        {
-          "url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/12/20261215_Ueno.pdf",
-          "text": "病院への受入照会回数が4回以上となる救急搬送の特徴を年齢層別に解析 ― 約5万件の救急搬送記録から、小児・成人・高齢者 それぞれの関連要因を検討 ―",
           "score": 2
         }
       ],
@@ -3183,17 +3183,17 @@
           "isPdf": false
         },
         {
+          "url": "https://knzwls.w3.kanazawa-u.ac.jp/houmu/",
+          "text": "掲載日 2026 年 12 月 21 日 令和９（2027）年度金沢大学法科大学院入学試験（C日程）合格者発表",
+          "linkScore": 3,
+          "textScore": 8,
+          "isPdf": false
+        },
+        {
           "url": "https://www.kanazawa-u.ac.jp/adm/191532/",
           "text": "掲載日 2026 年 11 月 30 日 令和９年度KUGS特別入試（総合型選抜Ⅰ・Ⅱ、デジタル人材選抜Ⅱ、防災・復興人材選抜Ⅱ）、女子枠特別入試、帰国生徒選抜 第１次選考合格者発表",
           "linkScore": 3,
           "textScore": 6,
-          "isPdf": false
-        },
-        {
-          "url": "https://www.kanazawa-u.ac.jp/admission/forexaminees",
-          "text": "掲載日 2026 年 11 月 27 日 令和９年度特別選抜入試当日臨時バス（12月５日）について",
-          "linkScore": 6,
-          "textScore": 5,
           "isPdf": false
         },
         {
@@ -3211,17 +3211,17 @@
         "https://mhs3.mp.kanazawa-u.ac.jp/wp-content/uploads/2026/10/R9D-2_ApplicationGuidelines.pdf",
         "https://mhs3.mp.kanazawa-u.ac.jp/wp-content/uploads/2026/12/R9D-2_goukakusya.pdf",
         "https://mhs3.mp.kanazawa-u.ac.jp/data/examination/2021/20210806_R4-D_notice.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_keizai_kugs_sougou1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_kokusai_kugs_sougou1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_jinbun_kugs_sougou1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_rikou_kugs_sougou1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_iyakukagaku_kugs_sougou1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_yuugou_dejitaru_sumato1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_rikou_dejitaru1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_rikou_bosai1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_rikou_josiwaku1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_kokusai_kikoku1ji.pdf",
-        "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/12/20261217.pdf"
+        "https://lawsschubu.jp/api/storage/news_letter/Fellowship%EF%BC%88%E3%83%95%E3%82%A7%E3%83%AD%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%EF%BC%89%E7%AC%AC95%E5%8F%B7.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/topics/doc/r3_freeconsult.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/admission/pdf/2021_nitteiD.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/admission/pdf/2021_nitteiC.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/admission/pdf/2021_nitteiB.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/admission/pdf/2021_nitteiA_add200818.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/admission/pdf/2021_nitteiA.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/admission/pdf/20200720.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/topics/doc/200325.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/topics/doc/190628.pdf",
+        "https://knzwls.w3.kanazawa-u.ac.jp/houmu/admission/pdf/H31tennyugaku.pdf"
       ],
       "ejuSnippets": [
         "諸外国の大学に比べて比率が低い理工系の女子学生や女性研究者・技術者を育成するための入試です。 医学類・高大院接続入試 薬学類・高大院接続入試 金沢大学への留学 在外留学生推薦入試 私費外国人留学生入試 入試情報（学士課程） 入試日程 Web出願 合格者発表 合否照会システム 募集要項 入試Q&A 入試データ（倍率や合格最低点） 過去問題及び正解・解答例 障がいのある志願者等の出願の事前相談および支援 入学試験の個人成績開示 検定料免除・返還 入学手続",
@@ -3231,7 +3231,7 @@
         "日本数学A-lympiad 」「 超然文学賞 」での入賞実績等により出願ができます。 女子枠特別入試 諸外国の大学に比べて比率が低い理工系の女子学生や女性研究者・技術者を育成するための入試です。 医学類・高大院接続入試 薬学類・高大院",
         "プ お問い合わせ MENU ENG トップ 入試情報 大学院（博士後期課程） 大学院（博士後期課程） Ｗｅｂ出願について 本専攻の出願方法は，Ｗｅｂ出願限定です。学生募集要項及び出願書類は，このＷｅｂサイトから電子ファイルをダウンロードして入手して下さい（紙媒体の配布は行いません）。 学生募集要項・出願書類（大学院博士後期課程） ≫ 令和9年度4月期入学 保健学専攻（博士後期課程）学生募集要項（2次募集） Application Guidelines (PDFファイル） ≫ 出願",
         "日程 ■出願期間 令和8年11月16日（月）～20日（金） ■試験期日 令和8年12月5日（土） ■合格者発表 令和8年12月11日（金） ※出願の際には本学の作成した募集要項を請求の上，詳細について確認して下さい。（請求方法は下記へ） --> ≫ 合格者発表 ≫ 令和4年度及び令和3年度10月期 保健学専攻（博士後期課程）受験上の注意 --> ≪ 前のページに戻る 当サイトでは、サイトの利便性向上のため、クッキー(Cookie)を使用しています。 サイトのクッキー(Cooki",
-        "タル人材選抜Ⅱ、防災・復興人材選抜Ⅱ）、女子枠特別入試、帰国生徒選抜 第１次選考合格者発表 &#8211; 金沢大学 アカンサスポータル （学内専用） 日本語 English 寄附・ご支援を お考えの方 アクセス お問い合わせ About Kanazawa U 金沢大学について Academics 学域・学類・大学院 Research 研究・産学連携 Global"
+        "教育 教員紹介 法務専攻について 概要 自己点検・評価 金沢大学ロースクール基金 基金について 活動報告 サイトマップ アクセス お問合せ 学生募集要項 リンク Google Analyticsの利用について --> --> 金沢大学大学院法学研究科法務専攻は、令和４年度に独立行政法人大学改革支援・学位授与機構が実施する法科大学院認証評価を受審し、大学改革支援・学位授与機構が定める法科大学院評価基準に適合しているとの評価を受けました。改善すべき事項として"
       ],
       "extractedScores": {
         "japanese": null,
@@ -3253,9 +3253,9 @@
           "pdfCount": 4
         },
         {
-          "url": "https://www.kanazawa-u.ac.jp/adm/191532/",
-          "snippetCount": 3,
-          "pdfCount": 10
+          "url": "https://knzwls.w3.kanazawa-u.ac.jp/houmu/",
+          "snippetCount": 5,
+          "pdfCount": 11
         }
       ],
       "extractedPdfs": [
@@ -3267,7 +3267,7 @@
           "error": null
         },
         {
-          "url": "https://mhs3.mp.kanazawa-u.ac.jp/wp-content/uploads/2023/04/r4kokushikekka.pdf",
+          "url": "https://knzwls.w3.kanazawa-u.ac.jp/houmu/admission/pdf/2021_nitteiD.pdf",
           "status": "ok",
           "pagesParsed": 1,
           "snippetCount": 0,
@@ -3282,7 +3282,7 @@
       "name": "青山学院大学",
       "nameJa": "青山学院大学",
       "domain": "https://www.aoyama.ac.jp/",
-      "checkedAt": "2026-12-20T19:56:18.757546+00:00",
+      "checkedAt": "2026-12-21T22:58:04.768712+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3435,7 +3435,7 @@
       "name": "立教大学",
       "nameJa": "立教大学",
       "domain": "https://www.rikkyo.ac.jp/",
-      "checkedAt": "2026-12-20T19:56:45.058433+00:00",
+      "checkedAt": "2026-12-21T22:58:29.142691+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3571,7 +3571,7 @@
       "name": "中央大学",
       "nameJa": "中央大学",
       "domain": "https://www.chuo-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:57:01.293059+00:00",
+      "checkedAt": "2026-12-21T22:58:44.722961+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3731,7 +3731,7 @@
       "name": "法政大学",
       "nameJa": "法政大学",
       "domain": "https://www.hosei.ac.jp/",
-      "checkedAt": "2026-12-20T19:57:27.333596+00:00",
+      "checkedAt": "2026-12-21T22:59:09.436410+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3874,7 +3874,7 @@
       "name": "同志社大学",
       "nameJa": "同志社大学",
       "domain": "https://www.doshisha.ac.jp/",
-      "checkedAt": "2026-12-20T19:57:55.053409+00:00",
+      "checkedAt": "2026-12-21T22:59:33.664357+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3965,7 +3965,7 @@
           "url": "https://www.doshisha.ac.jp/admissions_graduate/index.html",
           "text": "大学院入試受験生の方",
           "linkScore": 6,
-          "textScore": 12,
+          "textScore": 13,
           "isPdf": false
         },
         {
@@ -3996,7 +3996,7 @@
         "https://www.doshisha.ac.jp/files/nyugk/page/2027nyushi_yoko.pdf"
       ],
       "ejuSnippets": [
-        "入試の制度変更に関する重要なお知らせ インターネット出願 願書請求 資料請求 デジタルパンフレット 大学案内Webサイト Campus Life 2027年度入試要項 ニュース NEWS ニュース一覧 RSS 2026年12月18日 重 要 2028年度 商学部アドミッションズオフィス方式による入学者選抜（AO入試）の廃止および自己推薦入学試験の実施について（概要） 2026年12月17日 重 要 2028年度 文学部哲学科推薦選抜",
+        "入試の制度変更に関する重要なお知らせ インターネット出願 願書請求 資料請求 デジタルパンフレット 大学案内Webサイト Campus Life 2027年度入試要項 ニュース NEWS ニュース一覧 RSS 2026年12月21日 重 要 一般選抜入学試験の出願受付を開始しました 募集 2026年12月21日 重 要 一般選抜入学試験および大学入学共通テストを利用する入学試験 出願期間における入学課事務室 閉室のお知らせ",
         "文化情報学部 理工学部 生命医科学部 スポーツ健康科学部 心理学部 グローバル・コミュニケーション学部 グローバル地域文化学部 大学院 大学院 神学研究科 文学研究科 社会学研究科 法学研究科 経済学研究科 商学研究科 総合政策科学研究科 文化情報学研究科 理工学研究科 生命医科学研究科",
         "ール） メガメニューメニュー閉じる 研究・産官学連携 研究・産官学連携 研究所 人文科学研究所 アメリカ研究所 ハリス理化学研究所 リサーチ・イノベーション推進機構 リサーチ・イノベーション推進機構 研究者情報 研究者データベース（教員情報） 同志社大学次世代研究者プロファイル 客員教員 客員研究員 倫理審査室",
         "流・留学 国際交流・留学 海外留学 外国留学プログラム 留学準備 海外への留学を希望する方 本学への留学 大学・大学院［日本語で学ぶ］ 大学・大学院［英語で学ぶ］ 国際教養教育院 国際教育インスティテュート 国費留学制度の利用 交換留学制度の利用 本学に留学拠点を置く海外の大学 留学生支援制度 留学生への学費サポート",
@@ -4047,7 +4047,7 @@
       "name": "立命馆大学",
       "nameJa": "立命館大学",
       "domain": "https://www.ritsumei.ac.jp/",
-      "checkedAt": "2026-12-20T19:58:19.126689+00:00",
+      "checkedAt": "2026-12-21T22:59:56.978253+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4147,6 +4147,7 @@
       "bestAdmissionUrl": "https://admission.ritsumei.ac.jp/",
       "pdfLinks": [
         "https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/02-03.pdf",
+        "https://admission.ritsumei.ac.jp/media/2026/12/18/guidelines_info20261221.pdf",
         "https://admission.ritsumei.ac.jp/media/2026/07/13/R9_earphones_hutekigou.pdf",
         "https://admission.ritsumei.ac.jp/media/2026/08/03/2026kakikyugyo.pdf",
         "https://admission.ritsumei.ac.jp/assets/file/2026/request/request-plazanagoya2026.pdf",
@@ -4155,10 +4156,10 @@
       ],
       "ejuSnippets": [
         "学部 入試 研究 グローバル 課外活動 ⼤学⽣活サポート 在学生・卒業生インタビュー 学費・奨学金 学費・奨学金 TOP 近畿圏外からの入学者を支援する奨学金（募集要項） キャリア キャリア TOP 就職実績 学部を知る faculty 興味から学部を探す 法学部 産業社会学部 国際関係学部 文学部 デザイン・アート学部 経営学部 政策科学部 総合心理学部 グローバル教養学部 映像学部 情報理工学部 経済学部",
-        "ネジメント学部 理工学部 生命科学部 薬学部 FEATURED CONTENTS --> --> --> --> Q u i c k L i n k 出願受付中の入試 入試要項・出願書類 入試情報 イベント 学部紹介 英語で学ぶ お 知 ら せ お知らせ一覧を見る ALL 入試情報 イベント その他 2026.11.16 入試情報 重要 【11/16更新】2027年度「文化・芸術活動に優れた者の特別選抜入学試験」「スポーツ能力に優れた者",
-        ".09.18 イベント 立命館大学英語対策講座の開催情報を公開しました！ 2026.09.08 入試情報 【2027年度一般選抜受験者対象】「近畿圏外からの入学者を支援する奨学金」の募集要項を公開しました。 2026.11.16 入試情報 重要 【11/16更新】2027年度「文化・芸術活動に優れた者の特別選抜入学試験」「スポーツ能力に優れた者の特別選抜入学試験」第2次選考結果を掲示しました。 2026.10.30 入試情報 重要 「一般選抜入学試験」の2027年度入学試験要項",
-        "を公開しました。 2026.09.08 入試情報 【2027年度一般選抜受験者対象】「近畿圏外からの入学者を支援する奨学金」の募集要項を公開しました。 2026.07.21 入試情報 令和9年度 大学入学共通テスト「イヤホン不適合措置」申請への対応について 2026.07.21 入試情報 2027年度入試の特別入試・一般選抜における災害等に伴う入学検定料の特別措置について公開しています。 2026.10.30 イベント",
-        "品として実社会に届けたい 東レ株式会社 生命科学研究科 2024年修了、生命科学部 2019年卒業 2026年UP 在学生 生命科学部 化学好きを惹きつける高度な分析環境 地球規模の課題解決に挑む生命科学の学び 生命科学研究科 応用化学コース 博士課程前期課程 1回生 2026年UP 卒業生 生命科学部 モノづくりの下流から上流まで経験を積みメーカーとし"
+        "ネジメント学部 理工学部 生命科学部 薬学部 FEATURED CONTENTS --> --> --> --> Q u i c k L i n k 出願受付中の入試 入試要項・出願書類 入試情報 イベント 学部紹介 英語で学ぶ お 知 ら せ お知らせ一覧を見る ALL 入試情報 イベント その他 2026.12.21 入試情報 重要 「2027年度⼀般選抜⼊学試験要項」における 3 ⽉⼊試合格者対象 ⼊学⼿続関連の⽇程に関する訂正に",
+        "報 重要 「一般選抜入学試験」の2027年度入学試験要項を公開しました。 2026.09.08 入試情報 【2027年度一般選抜受験者対象】「近畿圏外からの入学者を支援する奨学金」の募集要項を公開しました。 2026.07.21 入試情報 令和9年度 大学入学共通テスト「イヤホン不適合措置」申請への対応について 2026.12.21 イベント 一般選抜オンライン説明会（1月）の開催情報を公開しました！ 2026.10.30 イベント 一般選抜入試説明会＆対策講座イベントの開催",
+        "品として実社会に届けたい 東レ株式会社 生命科学研究科 2024年修了、生命科学部 2019年卒業 2026年UP 在学生 生命科学部 化学好きを惹きつける高度な分析環境 地球規模の課題解決に挑む生命科学の学び 生命科学研究科 応用化学コース 博士課程前期課程 1回生 2026年UP 卒業生 生命科学部 モノづくりの下流から上流まで経験を積みメーカーとし",
+        "ての役割を理解した研究者に。 積水化学工業株式会社 2019年卒業 2025年UP 卒業生 生命科学部 大学で研究した「心臓」のように 人の暮らしを健やかにする商品開発に取り組む。 パナソニック株式会社 2015年卒業 2025年UP 在学生"
       ],
       "extractedScores": {
         "japanese": null,
@@ -4172,7 +4173,7 @@
         {
           "url": "https://admission.ritsumei.ac.jp/",
           "snippetCount": 5,
-          "pdfCount": 3
+          "pdfCount": 4
         },
         {
           "url": "https://admission.ritsumei.ac.jp/request/",
@@ -4194,7 +4195,7 @@
           "error": null
         },
         {
-          "url": "https://admission.ritsumei.ac.jp/media/2026/07/13/R9_earphones_hutekigou.pdf",
+          "url": "https://admission.ritsumei.ac.jp/media/2026/12/18/guidelines_info20261221.pdf",
           "status": "ok",
           "pagesParsed": 1,
           "snippetCount": 0,
@@ -4209,7 +4210,7 @@
       "name": "埼玉大学",
       "nameJa": "埼玉大学",
       "domain": "https://www.saitama-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:58:50.167082+00:00",
+      "checkedAt": "2026-12-21T23:00:25.866131+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4258,16 +4259,6 @@
           "score": 3
         },
         {
-          "url": "https://www.saitama-u.ac.jp/international/archives/indiaevent_20261128.html",
-          "text": "[2026.12.11]ニュース 第５回日印大学等フォーラムに参加しました",
-          "score": 3
-        },
-        {
-          "url": "https://www.saitama-u.ac.jp/news_archives/202612111330.html",
-          "text": "[2026.12.11]ニュース 大学入学共通テスト実施に伴う入構規制について",
-          "score": 3
-        },
-        {
           "url": "https://www.saitama-u.ac.jp/exam_archives/202612110940.html",
           "text": "[2026.12.11]入試情報 受験生向けオンラインマガジン『SAIDAI CONCIERGE』について",
           "score": 3
@@ -4285,6 +4276,16 @@
         {
           "url": "https://www.saitama-u.ac.jp/exam_archives/202611041600.html",
           "text": "[2026.11.05]入試情報 2026年 第2回 人文社会科学研究科(学際系)大学院説明会を開催します",
+          "score": 3
+        },
+        {
+          "url": "https://www.saitama-u.ac.jp/exam_archives/202610301200.html",
+          "text": "[2026.10.30]入試情報 受験生向けオンラインマガジン『SAIDAI CONCIERGE』について",
+          "score": 3
+        },
+        {
+          "url": "https://www.saitama-u.ac.jp/international/archives/202611261000.html",
+          "text": "【12月は3回開催！】～GLOBAL TUESDAY～留学/国際交流イベントのお知らせ",
           "score": 3
         }
       ],
@@ -4395,7 +4396,7 @@
       "name": "静冈大学",
       "nameJa": "静岡大学",
       "domain": "https://www.shizuoka.ac.jp/",
-      "checkedAt": "2026-12-20T19:59:12.675479+00:00",
+      "checkedAt": "2026-12-21T23:00:47.591451+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4589,7 +4590,7 @@
       "name": "新潟大学",
       "nameJa": "新潟大学",
       "domain": "https://www.niigata-u.ac.jp/",
-      "checkedAt": "2026-12-20T19:59:37.256622+00:00",
+      "checkedAt": "2026-12-21T23:01:11.388083+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4618,11 +4619,6 @@
           "score": 6
         },
         {
-          "url": "https://www.niigata-u.ac.jp/campus/life/residence/application/",
-          "text": "令和9年4月学生寮入寮者募集について 2026年12月14日 お知らせ",
-          "score": 6
-        },
-        {
           "url": "https://www.niigata-u.ac.jp/international/",
           "text": "留学・国際連携",
           "score": 3
@@ -4639,13 +4635,6 @@
         }
       ],
       "candidatePages": [
-        {
-          "url": "https://www.niigata-u.ac.jp/campus/life/residence/application/",
-          "text": "令和9年4月学生寮入寮者募集について 2026年12月14日 お知らせ",
-          "linkScore": 6,
-          "textScore": 13,
-          "isPdf": false
-        },
         {
           "url": "https://www.niigata-u.ac.jp/admissions/faculty/modification/",
           "text": "入学者選抜における変更点（2026年7月23日更新）",
@@ -4673,51 +4662,53 @@
           "linkScore": 6,
           "textScore": 9,
           "isPdf": false
+        },
+        {
+          "url": "https://www.niigata-u.ac.jp/international/",
+          "text": "留学・国際連携",
+          "linkScore": 3,
+          "textScore": 9,
+          "isPdf": false
         }
       ],
       "errors": [],
-      "bestAdmissionUrl": "https://www.niigata-u.ac.jp/campus/life/residence/application/",
+      "bestAdmissionUrl": "https://www.niigata-u.ac.jp/admissions/faculty/modification/",
       "pdfLinks": [
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/12/nyuryo04_1.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/12/nyuryo04_2.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/12/nyuryo04_3.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/12/nyuryo04_4.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/12/nyuryo04_5.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/12/nyuryo04_6.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/nyuryo10_youkou.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/nyuryo04_2.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/nyuryo04_3.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/nyuryo04_5.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/nyuryo04_4.pdf",
         "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/scihenkou20260723_2.pdf",
         "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/scihenkou20260723_1.pdf",
         "https://www.niigata-u.ac.jp/wp-content/uploads/2026/01/scihenkou20260108.pdf",
-        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/03/eduhenkou20260313.pdf"
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2026/03/eduhenkou20260313.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2025/09/ecohenkou20250919.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2025/09/medhenkou20250901.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2025/07/agrhenkou20250724.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2025/05/medhenkou20250509.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2024/09/enghenkou20240906.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2024/08/eduhenkou20240722.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2024/04/r7senbatsukeikasoti.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2024/04/r7senbatsukeikasoti_1.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2024/04/r7senbatsukeikasoti_2.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2024/04/r7senbatsukeikasoti_3.pdf",
+        "https://www.niigata-u.ac.jp/wp-content/uploads/2022/12/r7senbatsuhouhouyokoku.pdf"
       ],
       "ejuSnippets": [
-        "寮者の募集について 令和9年4月学生寮入寮者募集について（令和9年4月入学予定の方へ） 学生寮の出願受付は、入試区分（一般選抜、総合型選抜、学校推薦型選抜、帰国生徒特別選抜、社会人特別選抜、私費外国人留学生特別選抜及び編入学試験）にかかわらず一斉に行います。 【募集要項等の入手方法】 ○ 新潟大学ホームページに学生寮入寮者募集要項と出願様式を掲載しますので、ダウンロードしてください。 ○新潟大学ホームページでの掲載期間は、 令和8年12月14日（月曜日）～令和9年2月19日（金曜日） です。 ○入寮者募集",
-        "の学生寮入寮者募集についてはこちら 日本語サイトページ 英語サイトページ ※後日公開を予定しています。 学生寮入寮者募集について（日本人学生向け） ○入寮に関する詳細については、以下の募集要項をご覧ください。 令和9年4月学生寮入寮者募集要項 （様式）入寮願・家庭調書 （PDF） （Word） 家庭調書の書き方（記入例） （様式）令和9年4月学生寮入寮に係る提出書類チェックシート （様式）給与支払証明書 （PDF） （Word） 入寮願・郵送用宛名用紙 （1）出願条件 通学所要時",
-        "居室のサイズや備品等についても掲載しておりますので、参考にしてください。 学生寮 令和8年10月学生寮入寮者について、下記のとおり募集します。 出願方法等の詳細は、「 令和8年10月学生寮入寮者募集要項（在学生用） 」をご確認ください。 ■入寮日 令和8年10月1日（木曜日） ■募集対象者 在学生（留学生は除く。） ■募集人員 六花寮男子棟 …学部学生、大学院生 計5名 六花寮女子棟 …学部学生、大学院生 計5名 五十嵐寮A棟（男子） … 学部学生5名 五十嵐寮B棟（女子） … 学部学生5名 ■出",
-        "願期間 令和8年7月1日（水曜日）～7月17日（金曜日）17時15分（必着） 令和8年10月学生寮入寮者募集要項（在学生用） （様式）学生寮入寮願・家庭調書 （PDF） （Word） 家庭調書の書き方（記入例） （様式）給与支払証明書 （PDF） （Excel） （様式）令和8年10月学生寮入寮に係る提出書類チェックシート --> 募集要項等の入手方法 新潟大学ホームページに学生寮入寮者募集要項と出願様式を",
-        "年12月14日（月曜日）～令和9年2月19日（金曜日） です。 ○入寮者募集については、下記も参照願います。 ○ 留学生の学生寮入寮者募集についてはこちら 日本語サイトページ 英語サイトページ ※後日公開を予定しています。 学生寮入寮者募集について（日本人学生向け） ○入寮に関する詳細については、以下の募集要項をご覧ください。 令和9年4月学生寮入寮者募集要項 （様式）入寮願・家庭",
         "資料展示館 閉じる 入学者選抜における変更点 ホーム 入試情報 学部入試 入学者選抜における変更点 ※詳細については、今後公表される入学者選抜要項・各選抜の学生募集要項を必ずご確認ください。 お知らせ ・2026/7/23 令和10年度学校推薦型選抜験の変更について（理学部）（令和8年7月23日掲載） を掲載しました。 ・2026/7/23 令和10年度第3年次編入学試験の変更について（理学部）（令和8年7月23日掲載） を掲載しました。 ・2026/5/1 令和9年度",
         "DX共創コースの開設について（令和6年6月26日掲載） （PDF：5.7MB） ▸ 令和7年度入学者選抜試験の変更について（創生学部）（令和6年6月26日掲載） （PDF：160KB） 令和7年度私費外国人留学生特別選抜の選抜方法の変更について（経済科学部）（令和6年5月1日公表） （PDF：38KB） 令和7年度工学部入学者選抜 総合型選抜・学校推薦型選抜Ⅰ型における基礎学力試験参考問題の公表について（令和6年4月18日） （PDF：57KB） ▸ 1．令和7年度総合型選抜 基礎学力試験（数学） 参考問題 （PDF",
-        "合型選抜・学校推薦型選抜Ⅰ型における基礎学力試験参考問題の公表について（令和6年4月18日） （PDF：57KB） ▸ 1．令和7年度総合型選抜 基礎学力試験（数学） 参考問題 （PDF：79KB） ▸ 2．令和7年度学校推薦型選抜Ⅰ型 基礎学力試験（数学） 参考問題 （PDF：265KB） 令和7年度入学者選抜方法等の変更について（理学部）（令和5年9月15日公表） （PDF：41KB） 令和"
+        "合型選抜・学校推薦型選抜Ⅰ型における基礎学力試験参考問題の公表について（令和6年4月18日） （PDF：57KB） ▸ 1．令和7年度総合型選抜 基礎学力試験（数学） 参考問題 （PDF：79KB） ▸ 2．令和7年度学校推薦型選抜Ⅰ型 基礎学力試験（数学） 参考問題 （PDF：265KB） 令和7年度入学者選抜方法等の変更について（理学部）（令和5年9月15日公表） （PDF：41KB） 令和",
+        "ター 駅南キャンパスときめいと 旭町学術資料展示館 閉じる 学校推薦型選抜 ホーム 入試情報 学部入試 学校推薦型選抜 令和9年度学校推薦型選抜学生募集要項 下記をクリックするとそれぞれの学生募集要項の先頭にジャンプします 人文学部、教育学部、法学部、経済科学部、理学部、医学部（保健学科）、歯学部、工学部、農学部 医学部（医学科） 令和9年度学校推薦型選抜学生募集要項【人文学部、教育学部、法学部、経済科学部、理学部、医学部（保健学科）、歯学部、工学部、農学部",
+        "：511KB) 面接のための参考資料（理学部（数学、物理学、地質科学、自然環境科学プログラム）用） (PDF：410KB) 推薦書様式 (Word：27KB) 令和9年度学校推薦型選抜学生募集要項【医学部（医学科）】(PDF) ※令和9年度の情報については、確定次第、順次公表予定です。 --> PDF：3.4MB ※読み込みに時間がかかる場合があります。 所定様式 以下の様式をダウンロードしてご利用ください。様式の各項目は変更を加えずに提出してください。 調査書作成に関するお願い (PDF：3",
+        "72KB) 志願理由書（教育学部用） (PDF：552KB) 志願理由書（経済科学部、医学部(保健学科)用） (PDF：403KB) 志願理由書（理学部(化学、生物学プログラム)用） (PDF：324KB) 志願理由書（歯学部用） (PDF：511KB) 面接のための参考資料（理学部（数学、物理学、地質科学、自然環境科学プログラム）用） (PDF：410KB) 推薦書様式 (Word：",
+        "令和9年度一般選抜、帰国生徒特別選抜、私費外国人留学生特別選抜学生募集要項の公表について | 入試情報 | ニュース | 新潟大学 JavaScriptが無効のため、一部機能がご利用いただけない場合や正しい情報を取得できない場合がございます。 Menu 大学案内 学部・大学院 学生生活・就職 入試情報 研究・社会連携 留学・国際連携 ニュー",
+        "センター 日本酒学センター ビッグデータアクティベーション研究センター 駅南キャンパスときめいと 旭町学術資料展示館 閉じる 令和9年度一般選抜、帰国生徒特別選抜、私費外国人留学生特別選抜学生募集要項の公表について ホーム ニュース 令和9年度一般選抜、帰国生徒特別選抜、私費外国人留学生特別選抜学生募集要項の公表について 2026年11月20日 入試情報 シェア Tweet 令和9年度一般選抜、帰国生徒特別選抜、私費外国人留学生特別選抜学生募集要項を"
       ],
       "extractedScores": {
         "japanese": null,
         "math": null,
-        "physics": null,
+        "physics": 40,
         "chemistry": null,
-        "biology": null,
+        "biology": 30,
         "japanWorld": null
       },
       "extractedPages": [
-        {
-          "url": "https://www.niigata-u.ac.jp/campus/life/residence/application/",
-          "snippetCount": 5,
-          "pdfCount": 11
-        },
         {
           "url": "https://www.niigata-u.ac.jp/admissions/faculty/modification/",
           "snippetCount": 3,
@@ -4727,21 +4718,26 @@
           "url": "https://www.niigata-u.ac.jp/admissions/faculty/recommendation/",
           "snippetCount": 3,
           "pdfCount": 15
+        },
+        {
+          "url": "https://www.niigata-u.ac.jp/news/2026/1310190/",
+          "snippetCount": 3,
+          "pdfCount": 0
         }
       ],
       "extractedPdfs": [
         {
-          "url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/12/nyuryo04_1.pdf",
+          "url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/scihenkou20260723_2.pdf",
           "status": "ok",
-          "pagesParsed": 10,
-          "snippetCount": 3,
+          "pagesParsed": 3,
+          "snippetCount": 5,
           "error": null
         },
         {
-          "url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/12/nyuryo04_2.pdf",
+          "url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/scihenkou20260723_1.pdf",
           "status": "ok",
-          "pagesParsed": 2,
-          "snippetCount": 0,
+          "pagesParsed": 1,
+          "snippetCount": 1,
           "error": null
         }
       ],
@@ -4753,7 +4749,7 @@
       "name": "信州大学",
       "nameJa": "信州大学",
       "domain": "https://www.shinshu-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:00:06.187531+00:00",
+      "checkedAt": "2026-12-21T23:01:38.508339+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4925,7 +4921,7 @@
       "name": "熊本大学",
       "nameJa": "熊本大学",
       "domain": "https://www.kumamoto-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:00:29.719607+00:00",
+      "checkedAt": "2026-12-21T23:02:00.943409+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4960,7 +4956,7 @@
         },
         {
           "url": "https://www.kumamoto-u.ac.jp/kokusaikouryuu/whatsnew/rc_photogallery",
-          "text": "在学生 海外で出会った世界をシェアしよう！「留学フォトギャラリー」掲載写真を募集 開催日: 2026年9月1日 - 2026年12月28日",
+          "text": "在学生 【募集期間延長＆企画拡大！】海外で出会った世界をシェアしよう！「留学フォトギャラリー」掲載写真を募集 開催日: 2026年9月1日 - 2027年1月31日",
           "score": 3
         },
         {
@@ -4979,7 +4975,7 @@
         },
         {
           "url": "https://www.kumamoto-u.ac.jp/kokusaikouryuu/whatsnew/rc_photogallery",
-          "text": "在学生 海外で出会った世界をシェアしよう！「留学フォトギャラリー」掲載写真を募集 開催日: 2026年9月1日 - 2026年12月28日",
+          "text": "在学生 【募集期間延長＆企画拡大！】海外で出会った世界をシェアしよう！「留学フォトギャラリー」掲載写真を募集 開催日: 2026年9月1日 - 2027年1月31日",
           "linkScore": 3,
           "textScore": 10,
           "isPdf": false
@@ -5012,14 +5008,14 @@
         "https://www.kyoso.kumamoto-u.ac.jp/wp/wp-content/uploads/7c546b5567facc3455f411be3ecfd2be.pdf"
       ],
       "ejuSnippets": [
-        "お知らせ 熊本駅・博多駅でデジタルサイネージ広告を掲出します 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.11.25 お知らせ イベント 学生の交流と共創を育む空間に「室町ケミカルラウンジ」― 多言語文化総合教育棟のネーミングライツ契約を締結 2026.11.10 お知らせ イベント 【イベント情報】デブコタ・ハリ准",
-        "学研修特別課程（全学プログラム）」に共創学環の一期生7名が参加しました！ 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.08.31 入試 お知らせ 【申込期限：9/10まで！】令和９（2027）年度 熊本大学共創学環入学者選抜 総合型選抜Ⅰ「Kumamoto 探究入試」地域課題解決セミナー及びグローバル課題解決セミナーについて 2026.07.17",
+        "お知らせ 熊本駅・博多駅でデジタルサイネージ広告を掲出します 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.11.25 お知らせ イベント 学生の交流と共創を育む空間に「室町ケミカルラウンジ」― 多言語文化総合教育棟のネーミングライツ契約を締結 2026.12.21 お知らせ 「自分の可能性を広げる学び」―共創学環の学生が「",
+        "お知らせ 熊本駅・博多駅でデジタルサイネージ広告を掲出します 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.11.25 お知らせ イベント 学生の交流と共創を育む空間に「室町ケミカルラウンジ」― 多言語文化総合教育棟のネーミングライツ契約を締結 2026.11.25 お知らせ イベント 学生の交流と共創を育む空間に「室",
+        "学研修特別課程（全学プログラム）」に共創学環の一期生7名が参加しました！ 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.08.31 お知らせ 入試 【申込期限：9/10まで！】令和９（2027）年度 熊本大学共創学環入学者選抜 総合型選抜Ⅰ「Kumamoto 探究入試」地域課題解決セミナー及びグローバル課題解決セミナーについて 2026.07.17",
         "お知らせ 入試 【募集要項公表】令和９（2027）年度 熊本大学共創学環 総合型選抜Ⅰ・Ⅱ（Kumamoto探究入試、国際バカロレア入試、海外在住者入試）の学生募集要項を公表しました 2026.07.03 お知らせ 入試 令和９（2027）年度 熊本大学共創学環入学者選抜 総合型選抜Ⅰ「Kumamoto 探究入試」について 2026.06.10 お知らせ 入試 令和9年度（2027年度）熊本大学入学者選抜要項の公表 お知らせ一覧",
-        "てください。 ※何度でも応募できます。 ※人物が写っている写真については、被写体本人の了承を得たうえで応募してください。 ※その他の応募条件・注意事項については、Moodleに掲載している募集要項をご確認ください。 【教職員向け・教職員が見た世界】 海外出張や研修、留学、国際交流などで訪れた国や地域で、印象に残った風景や出来事はありませんか？ 現地の大学の様子、美しい街並み、食文化、ちょっと驚いた出来事など、皆様が海外で出会った一場面を、ぜひ学生たちにも紹介してください。 過去に撮影した写真",
+        "先リンク ※何度でも応募できます。 ※人物が写っている写真については、被写体本人の了承を得たうえで応募してください。 ※その他の応募条件・注意事項については、Moodleに掲載している募集要項をご確認ください。 【教職員向け・教職員が見た世界】 海外出張や研修、留学、国際交流などで訪れた国や地域で、印象に残った風景や出来事はありませんか？ 現地の大学の様子、美しい街並み、食文化、ちょっと驚いた出来事など、皆様が海外で出会った一場面を、ぜひ学生たちにも紹介してください。 過去に撮影した写真",
         "大学サンアントニオ校(UTSA)建築学部長が谷口学長を表敬訪問 北京工業大学（BUT）訪問団が谷口学長を表敬訪問 平成25年度前期熊本大学国際化推進センター日本語研修コース及び熊本大学短期留学コース開講式の開催 熊本大学サマープログラム2013の参加案内 テキサス大学サンアントニオ校（UTSA）が来学 熊本留学生交流推進会議総会を開催しました 上海交通大学国際及び公共業務学院（中国）と部局間",
         "際連携機構 タイ・バンコクにてAUN-SUN/SixERSサマーセミナーを実施 第10回 熊本大学フォーラム（インドネシア・スラバヤ）を開催します ノーベル化学賞受賞者 ヨハン・ダイゼンホーファー博士が来学しました 谷口学長、韓国・KAIST主催の「国際学長フォーラム2013」に出席 谷口学長がヤンゴン大学（ミャンマー国）を訪問 谷口学長がミャンマー「工学教育拡充プロジェクト」開始式典に出席",
-        "ークショップに参加 英国リーズ大学、日本学術振興会ロンドン研究連絡センターを伊原副学長（国際交流担当）が表敬訪問 平成26年度前期熊本大学国際化推進センター日本語研修コース及び熊本大学短期留学コース開講式の開催 四川大学（中国）における熊大-川大環境生物技術研究センターオープニングセレモニーに出席 アルバータ大学 Sirish L. Shah教授が来学 南開大学（中国）における大学間学術交流協",
-        "業生4名が原田学長を表敬訪問 モンタナ州立大学国際部長（アメリカ合衆国）が原田学長、高島副学長を表敬訪問 アイルランガ大学（インドネシア）人文学部日本研究科日本語講師訪問団がグローバル教育カレッジ長を表敬訪問 桂林理工大学（中華人民共和国）との大学間交流協定調印式を実施しました 安徽大学（中華人民共和国）と大学間交流協定を締結しました 平成27年度「国立大学改革強化推進補助金」に採択されました"
+        "ークショップに参加 英国リーズ大学、日本学術振興会ロンドン研究連絡センターを伊原副学長（国際交流担当）が表敬訪問 平成26年度前期熊本大学国際化推進センター日本語研修コース及び熊本大学短期留学コース開講式の開催 四川大学（中国）における熊大-川大環境生物技術研究センターオープニングセレモニーに出席 アルバータ大学 Sirish L. Shah教授が来学 南開大学（中国）における大学間学術交流協"
       ],
       "extractedScores": {
         "japanese": 202,
@@ -5032,7 +5028,7 @@
       "extractedPages": [
         {
           "url": "https://www.kyoso.kumamoto-u.ac.jp/",
-          "snippetCount": 3,
+          "snippetCount": 4,
           "pdfCount": 1
         },
         {
@@ -5063,7 +5059,7 @@
       "name": "九州工业大学",
       "nameJa": "九州工業大学",
       "domain": "https://www.kyutech.ac.jp/",
-      "checkedAt": "2026-12-20T20:00:53.728242+00:00",
+      "checkedAt": "2026-12-21T23:02:40.427145+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5089,16 +5085,6 @@
         {
           "url": "https://www.kyutech.ac.jp/whats-new/topics/entry-1331372.html",
           "text": "令和８年度留学生向け安全講習会を開催しました 2026.12.08 国際",
-          "score": 3
-        },
-        {
-          "url": "https://www.kyutech.ac.jp/whats-new/event/entry-12394.html",
-          "text": "ゆめタウン飯塚2階 つなぐカフェ@飯塚(ゆめホール)&nbsp; 【参加者募集】テック×デザイン ファミリーワークショップ 開催日：2026年12月13日(日) ※申込締切12月4日(金)",
-          "score": 3
-        },
-        {
-          "url": "https://www.kyutech.ac.jp/whats-new/event/entry-1422433.html",
-          "text": "コンパルホール 多目的ホール&nbsp; 【参加者募集】宇宙アーキテクト育成シンポジウム2026大分 開催日：2026年12月16日(水)",
           "score": 3
         },
         {
@@ -5145,17 +5131,17 @@
           "isPdf": false
         },
         {
+          "url": "https://www.kyutech.ac.jp/examination/",
+          "text": "入試",
+          "linkScore": 3,
+          "textScore": 13,
+          "isPdf": false
+        },
+        {
           "url": "https://www.kyutech.ac.jp/exchange/international-exchange.html",
           "text": "国際交流",
           "linkScore": 3,
           "textScore": 10,
-          "isPdf": false
-        },
-        {
-          "url": "https://www.kyutech.ac.jp/whats-new/topics/entry-1331372.html",
-          "text": "令和８年度留学生向け安全講習会を開催しました 2026.12.08 国際",
-          "linkScore": 3,
-          "textScore": 8,
           "isPdf": false
         }
       ],
@@ -5237,7 +5223,7 @@
       "name": "芝浦工业大学",
       "nameJa": "芝浦工業大学",
       "domain": "https://www.shibaura-it.ac.jp/",
-      "checkedAt": "2026-12-20T20:01:18.252711+00:00",
+      "checkedAt": "2026-12-21T23:03:04.449548+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5253,6 +5239,11 @@
         {
           "url": "https://shibaura-it-admission.pushappuniv.com/",
           "text": "",
+          "score": 3
+        },
+        {
+          "url": "https://www.shibaura-it.ac.jp/headline/detail/20261221-7070-001.html",
+          "text": "2026/12/21 お知らせ システム理工学部「国際プログラム」の定員を拡大します（2027年度入学生より）",
           "score": 3
         },
         {
@@ -5284,6 +5275,13 @@
           "isPdf": false
         },
         {
+          "url": "https://www.shibaura-it.ac.jp/headline/detail/20261221-7070-001.html",
+          "text": "2026/12/21 お知らせ システム理工学部「国際プログラム」の定員を拡大します（2027年度入学生より）",
+          "linkScore": 3,
+          "textScore": 3,
+          "isPdf": false
+        },
+        {
           "url": "https://shibaura-it-admission.pushappuniv.com/",
           "text": "",
           "linkScore": 3,
@@ -5301,14 +5299,14 @@
         "https://www.shibaura-it.ac.jp/assets/2026-design.pdf"
       ],
       "ejuSnippets": [
-        "、世界から学ぼう。世界に貢献しよう。 入試情報 2026.12.11 デザイン工学部2027年度入学生の就学地について（経過報告） 2026.09.01 2027年度一般入学者選抜 募集要項の公開について 一覧へ イベント情報 2026.10.16 【アーカイブ動画公開】2027年度一般入試目前！合格のチャンスを広げるオンライン説明会&学生体験談 2026.09.03 一般入試目前！合格のチャンスを広げるオンライン説明会&学生体験談 予約開始！ 一覧へ ピックアップ 学",
         "p Copyright &copy; SHIBAURA INSTITUTE OF TECHNOLOGY, All Rights Reserved. 10分でわかる！ 大学概要 入試情報・ 募集要項 自由見学の 申込み 大学案内・ 資料請求",
         "情報課程 メディアコース システム理工学部 情報課程 データサイエンスコース 数理科学系 システム理工学部 数理科学課程 数理科学コース 物質・化学系 工学部 物質化学課程 環境・物質工学コース 工学部 物質化学課程 化学・生命工学コース 生命系 システム理工学部 生命科学課程 生命科学コース システム理工学部 生命科学課程 医工学コース システム理工学部 生命科学",
         "情報課程 メディアコース システム理工学部 情報課程 データサイエンスコース 数理科学系 システム理工学部 数理科学課程 数理科学コース 物質・化学系 工学部 物質化学課程 環境・物質工学コース 工学部 物質化学課程 化学・生命工学コース 生命系 システム理工学部 生命科学課程 生命科学コース システム理工学部 生命科学課程 医工学コース システム理工学部 生命",
         "について簡潔にまとめた一冊。 各入試方式の出願スケジュールや特徴、合格の可能性を高める併願の工夫や 実際に受験・入学した学生の体験談などを紹介しています。 出願手続きや流れの詳細については、必ず別途『募集要項』を確認してください。 入試ガイド2027を開く 【学部】募集要項を確認する 学部パンフレット 工学部パンフレットを開く システム理工学部パンフレットを開く デザイン工学部パンフレットを開く 2025年度の建築学部の研究活動をまとめたイヤーブックです。（所属は当時のもの） 建築学部イヤーブ",
         "ックを開く 資料請求 資料請求 学部入試 大学案内パンフレット 2026年度入試問題 【学部】募集要項 工学部サマースクーリング 自由見学の申込み 個人見学（1名～20名未満） 団体見学（20名～40名程度） 2024年度入試問題 2025年度入試問題 入学手続 インターネット出願 アクセス お問い合わせ 公開講座 寄付 芝浦工業大学 Official SNS",
         "学生生活・キャリア支援 HOME 入学案内 入学案内 Study at SIT アドミッションポリシー アドミッションポリシー 学部入試 入試情報サイト 【学部】募集要項 入学手続 大学案内パンフレット 2026年度オープンキャンパス 大学院入試 大学院理工学研究科の受験を考えている方へ 事前相談 学費・奨学金 入試スケジュール 【大学院】募集要項 飛び入学制度について 入学手続 科目等履修生・研究生 科目等履修生・研究生（募集概要）",
-        "入試情報サイト オープンキャンパス 大学での授業・生活がわかるイベントを多数開催！ 学部入試情報 学部の入試方式・募集要項はこちらをご覧ください。 デジタルブック テキストデジタルコンテンツとして、大学案内をご覧いただけます。 アクセス お問い合わせ 公開講座 寄付 芝浦工業大学 Official SNS Twitter Facebook Instagram YouTube TikTok"
+        "入試情報サイト オープンキャンパス 大学での授業・生活がわかるイベントを多数開催！ 学部入試情報 学部の入試方式・募集要項はこちらをご覧ください。 デジタルブック テキストデジタルコンテンツとして、大学案内をご覧いただけます。 アクセス お問い合わせ 公開講座 寄付 芝浦工業大学 Official SNS Twitter Facebook Instagram YouTube TikTok",
+        "対象 182 Shibaura Institute of Technology 2027 他にも、女子学生に手厚いサポートが あ る！ 学費・奨学金 入試体験 VOICE 理工系女子 特別入学者選抜 募集要項は こちらをチェック 募集学部 全学部・全コース 出願要件 ❶ 本学を専願とし、合格後、入学が確約できること ❷ 理工学分野に強い関心と意欲を持つ女子生徒であること（併設校生徒を除く） ❸ 本学指定の科目を履修、または履修見込みであること ❹ 数学および理科の学修成績の状況が基準値以上であること（コースにより異なる）"
       ],
       "extractedScores": {
         "japanese": null,
@@ -5321,7 +5319,7 @@
       "extractedPages": [
         {
           "url": "https://admissions.shibaura-it.ac.jp/",
-          "snippetCount": 4,
+          "snippetCount": 3,
           "pdfCount": 2
         },
         {
@@ -5359,7 +5357,7 @@
       "name": "学习院大学",
       "nameJa": "学習院大学",
       "domain": "https://www.gakushuin.ac.jp/",
-      "checkedAt": "2026-12-20T20:01:35.723265+00:00",
+      "checkedAt": "2026-12-21T23:03:22.387025+00:00",
       "status": "no_candidates",
       "topLinks": [],
       "candidatePages": [],
@@ -5385,7 +5383,7 @@
       "name": "关西大学",
       "nameJa": "関西大学",
       "domain": "https://www.kansai-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:01:37.457645+00:00",
+      "checkedAt": "2026-12-21T23:03:24.266722+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5573,17 +5571,17 @@
       "name": "关西学院大学",
       "nameJa": "関西学院大学",
       "domain": "https://www.kwansei.ac.jp/",
-      "checkedAt": "2026-12-20T20:02:05.857471+00:00",
+      "checkedAt": "2026-12-21T23:03:52.786993+00:00",
       "status": "ok",
       "topLinks": [
         {
-          "url": "https://ciec.kwansei.ac.jp/study",
-          "text": "大学・大学院への入学をお考えの外国人留学生の方",
-          "score": 9
+          "url": "https://www.kwansei.ac.jp/admissions/assets/2028_exploratory_global_sports_changes_notice_1221.pdf",
+          "text": "【2028年度総合型選抜】探求評価型・グローバル・スポーツ選抜入学試験における理系４学部の出願資格変更について（予告）",
+          "score": 11
         },
         {
-          "url": "https://www.kwansei.ac.jp/admissions/news/00521.html",
-          "text": "【2027年度一般選抜】入学試験要項の公開について",
+          "url": "https://ciec.kwansei.ac.jp/study",
+          "text": "大学・大学院への入学をお考えの外国人留学生の方",
           "score": 9
         },
         {
@@ -5637,6 +5635,11 @@
           "score": 3
         },
         {
+          "url": "https://mypage.s-axol.jp/kwansei/event/100",
+          "text": "2027年度一般選抜 出願直前説明会 イベント 1月12日（火）19:00～19:401月20日（水）19:00～19:40 オンライン（ZOOM） オンライン ／オンライン（ZOOM） --> 申込締切：各日程当日 受付中-->",
+          "score": 3
+        },
+        {
           "url": "https://www.kwansei.ac.jp/admissions/events/",
           "text": "",
           "score": 3
@@ -5644,11 +5647,6 @@
         {
           "url": "https://www.kwansei.ac.jp/research-activity/news/01236.html",
           "text": "2025.08.28 ［論文］ 田中裕久・工学部教授の液化水素安全に資する触媒研究論文がInternational Journal of Hydrogen Energyに掲載されました",
-          "score": 3
-        },
-        {
-          "url": "https://www.kwansei.ac.jp/research-activity/news/00673.html",
-          "text": "2025.06.25 ［論文］ 亀田啓悟・総合政策学部教授と学部ゼミ生との環境債に関する共同論文が国際学術誌International Review of Financial Analysisに掲載されました",
           "score": 3
         }
       ],
@@ -5682,10 +5680,10 @@
           "isPdf": false
         },
         {
-          "url": "https://www.kwansei.ac.jp/admissions/news/00521.html",
-          "text": "【2027年度一般選抜】入学試験要項の公開について",
-          "linkScore": 9,
-          "textScore": 9,
+          "url": "https://www.kwansei.ac.jp/admissions/events/#open-campus",
+          "text": "オープンキャンパス",
+          "linkScore": 3,
+          "textScore": 10,
           "isPdf": false
         }
       ],
@@ -5697,7 +5695,8 @@
         "https://www.kwansei.ac.jp/assets/innyuushi3.pdf",
         "https://www.kwansei.ac.jp/assets/innyuushi4.pdf",
         "https://www.kwansei.ac.jp/assets/innyuushi5.pdf",
-        "https://www.kwansei.ac.jp/admissions/assets/2027_admission_policy.pdf"
+        "https://www.kwansei.ac.jp/admissions/assets/2027_admission_policy.pdf",
+        "https://www.kwansei.ac.jp/admissions/assets/2028_exploratory_global_sports_changes_notice_1221.pdf"
       ],
       "ejuSnippets": [
         "ree Seeking Programs 英語学位取得コース Japanese-degree Seeking Programs(faculty) 日本語学位取得コース（学部） Japanese Seeking Programs(graduate school) 日本語学位取得コース（大学院） International Students Voice at KGU KGU",
@@ -5743,10 +5742,10 @@
           "error": null
         },
         {
-          "url": "https://www.kwansei.ac.jp/assets/innyuushi1.pdf",
+          "url": "https://www.kwansei.ac.jp/admissions/assets/2028_exploratory_global_sports_changes_notice_1221.pdf",
           "status": "ok",
-          "pagesParsed": 11,
-          "snippetCount": 2,
+          "pagesParsed": 1,
+          "snippetCount": 0,
           "error": null
         }
       ],
@@ -5758,9 +5757,19 @@
       "name": "宇都宫大学",
       "nameJa": "宇都宮大学",
       "domain": "https://www.utsunomiya-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:02:24.647932+00:00",
+      "checkedAt": "2026-12-21T23:04:12.098328+00:00",
       "status": "ok",
       "topLinks": [
+        {
+          "url": "https://admission.utsunomiya-u.ac.jp/information/admissions/014039.php",
+          "text": "2026.12.21 入試情報 令和10年度宇都宮大学国際学部第３年次編入学試験（令和９年度実施）に係る選抜方法等の変更について(予告)",
+          "score": 9
+        },
+        {
+          "url": "https://admission.utsunomiya-u.ac.jp/information/admissions/014040.php",
+          "text": "2026.12.21 入試情報 令和10年度宇都宮大学農学部第３年次編入学試験（令和９年度実施）について（お知らせ）",
+          "score": 9
+        },
         {
           "url": "https://admission.utsunomiya-u.ac.jp/entrance-exam-info/",
           "text": "入試情報",
@@ -5784,16 +5793,6 @@
         {
           "url": "https://www.utsunomiya-u.ac.jp/admission/index.php",
           "text": "入学・留学・学びなおし",
-          "score": 6
-        },
-        {
-          "url": "https://admission.utsunomiya-u.ac.jp/information/admissions/014006.php",
-          "text": "2026.11.30 入試情報 「令和８年度宇都宮大学工学部基盤工学科 学校推薦型選抜 基礎能力試験」の解答例の訂正について",
-          "score": 6
-        },
-        {
-          "url": "https://nyushi.utsunomiya-u.ac.jp/syutugan.html",
-          "text": "2026.11.11 入試情報 令和９年度学校推薦型選抜出願状況を公表しました",
           "score": 6
         },
         {
@@ -5846,15 +5845,22 @@
           "isPdf": false
         },
         {
-          "url": "https://admission.utsunomiya-u.ac.jp/entrance-exam-info/",
-          "text": "入試情報",
-          "linkScore": 6,
+          "url": "https://admission.utsunomiya-u.ac.jp/information/admissions/014039.php",
+          "text": "2026.12.21 入試情報 令和10年度宇都宮大学国際学部第３年次編入学試験（令和９年度実施）に係る選抜方法等の変更について(予告)",
+          "linkScore": 9,
           "textScore": 12,
           "isPdf": false
         },
         {
-          "url": "https://admission.utsunomiya-u.ac.jp/information/admissions/014006.php",
-          "text": "2026.11.30 入試情報 「令和８年度宇都宮大学工学部基盤工学科 学校推薦型選抜 基礎能力試験」の解答例の訂正について",
+          "url": "https://admission.utsunomiya-u.ac.jp/information/admissions/014040.php",
+          "text": "2026.12.21 入試情報 令和10年度宇都宮大学農学部第３年次編入学試験（令和９年度実施）について（お知らせ）",
+          "linkScore": 9,
+          "textScore": 12,
+          "isPdf": false
+        },
+        {
+          "url": "https://admission.utsunomiya-u.ac.jp/entrance-exam-info/",
+          "text": "入試情報",
           "linkScore": 6,
           "textScore": 12,
           "isPdf": false
@@ -5864,13 +5870,6 @@
           "text": "受験生ポータルサイト",
           "linkScore": 3,
           "textScore": 12,
-          "isPdf": false
-        },
-        {
-          "url": "https://www.utsunomiya-u.ac.jp/admission/guide01.php",
-          "text": "入学ガイド",
-          "linkScore": 6,
-          "textScore": 11,
           "isPdf": false
         }
       ],
@@ -5901,7 +5900,7 @@
         "/4/24(金) ・学内案内文(PDF) ・募集要項(PDF) （Excel様式） ・願書（様式1） ・推薦書（様式2） 公益財団法人 日揮・実吉奨学会 2026/5/7(木) ・学内案内文(PDF) ・募集要項(PDF) （Word様式） ・推薦書（兼宣誓書） （Excel様式） ・外国人留学生奨学金_申請書2026 ・GPA換算",
         "の アクセス キャンパス マップ アクセス 学内マップ menu 各種お知らせ 通常のお知らせ一覧 入試関連のお知らせ一覧 イベントカレンダー 重要なお知らせ 学生募集要項（学部入試） 大学概要 大学概要 トップ 大学案内 学費・奨学金 進路状況 ＦＡＱ アクセス キャンパスマップ 学部案内 学部案内 トップ データサイエンス経営学部 地域デザイン科学部 国際学部 共同教育学部 工学部 農学部 お知らせ お知らせ一覧",
         "ッション・ポリシー 資料請求 学部入学試験 学部入学試験 トップ 一般選抜 学校推薦型選抜 総合型選抜 Ａ：一般・特別 Ｂ：帰国生 Ｃ：社会人 Ｄ：外国人生徒 私費外国人留学生選抜 第3年次編入学試験 第3年次編入学試験 トップ データサイエンス経営学部 地域デザイン科学部 国際学部 工学部 農学部 大学院入学試験 大学院入学試験 トップ 地域創生科学研究科 博士前期課程(MC) 地域創生科学研究科 博士後期課程(DC) 教育学研究科 専門職",
-        "6.11.11 (Wed) 令和９年度学校推薦型選抜出願状況を公表しました 一般選抜 入試関連のお知らせ 学部入学試験 2026.11. 4 (Wed) 令和９年度一般選抜学生募集要項について 一般選抜 入試関連のお知らせ 学部入学試験 2026.11. 4 (Wed) 令和９年度一般選抜学生募集要項について 入試関連のお知らせ 学部入学試験 2026.6.11 (Thu) 令和１０年度入学者選抜（令和９年度実施）宇都宮大学入学者選抜に係る変更について(予告) 一般選抜"
+        "アドミッション・ポリシー 資料請求 合格者発表 学部入学試験 一般選抜 学校推薦型選抜 総合型選抜 Ａ：一般・特別 Ｂ：帰国生 Ｃ：社会人 Ｄ：外国人生徒 私費外国人留学生選抜 第3年次編入学試験 データサイエンス経営学部 地域デザイン科学部 国際学部 工学部 農学部 大学院入学試験 地域創生科学研究科 博士前期課程(MC) 地域創生科学研究科 博士後期課程(DC) 教育学研究科 専門職学位課程(教職大学院) 情報公開 学部入学試験出"
       ],
       "extractedScores": {
         "japanese": null,
@@ -5918,30 +5917,30 @@
           "pdfCount": 20
         },
         {
-          "url": "https://admission.utsunomiya-u.ac.jp/entrance-exam-info/",
-          "snippetCount": 5,
-          "pdfCount": 0
+          "url": "https://admission.utsunomiya-u.ac.jp/information/admissions/014039.php",
+          "snippetCount": 3,
+          "pdfCount": 1
         },
         {
-          "url": "https://admission.utsunomiya-u.ac.jp/information/admissions/014006.php",
+          "url": "https://admission.utsunomiya-u.ac.jp/information/admissions/014040.php",
           "snippetCount": 3,
           "pdfCount": 1
         }
       ],
       "extractedPdfs": [
         {
-          "url": "https://admission.utsunomiya-u.ac.jp/docs/R8_suisen_kibankougaku_202612teisei.pdf",
-          "status": "ok",
-          "pagesParsed": 1,
-          "snippetCount": 0,
-          "error": null
-        },
-        {
-          "url": "https://www.utsunomiya-u.ac.jp/docs/absence_113025-5.pdf",
+          "url": "https://admission.utsunomiya-u.ac.jp/docs/R10yokoku_kokusai_3hen.pdf",
           "status": "failed",
           "pagesParsed": 0,
           "snippetCount": 0,
-          "error": "HTTP Error 404: Not Found"
+          "error": "cryptography>=3.1 is required for AES algorithm"
+        },
+        {
+          "url": "https://admission.utsunomiya-u.ac.jp/docs/R10yokoku_nougaku_3hen.pdf",
+          "status": "failed",
+          "pagesParsed": 0,
+          "snippetCount": 0,
+          "error": "cryptography>=3.1 is required for AES algorithm"
         }
       ],
       "enrichStatus": "extracted"
@@ -5952,7 +5951,7 @@
       "name": "茨城大学",
       "nameJa": "茨城大学",
       "domain": "https://www.ibaraki.ac.jp/",
-      "checkedAt": "2026-12-20T20:02:49.399374+00:00",
+      "checkedAt": "2026-12-21T23:04:35.538142+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5966,6 +5965,11 @@
           "score": 3
         },
         {
+          "url": "https://www.ibaraki.ac.jp/m/generalinfo/information/2026/12/21015121.html",
+          "text": "2026.12.21 本学で大学入学共通テストを受験される皆様及び保護者等の皆様へ",
+          "score": 3
+        },
+        {
           "url": "https://www.ibaraki.ac.jp/admission/successful/index.html",
           "text": "2026.12.04 令和９年度学校推薦型選抜合格者を発表しました",
           "score": 3
@@ -5974,6 +5978,11 @@
           "url": "https://www.ibaraki.ac.jp/m/lifesupport/facility/dormitory/index.html#tebiki",
           "text": "2026.12.04 令和9年度水戸地区学生寮入寮者募集について",
           "score": 3
+        },
+        {
+          "url": "https://www.ibaraki.ac.jp/m/uploads/2026/12/IBADAI_Finder_1.pdf",
+          "text": "",
+          "score": 2
         }
       ],
       "candidatePages": [
@@ -6004,6 +6013,13 @@
           "linkScore": 3,
           "textScore": 8,
           "isPdf": false
+        },
+        {
+          "url": "https://www.ibaraki.ac.jp/m/generalinfo/information/2026/12/21015121.html",
+          "text": "2026.12.21 本学で大学入学共通テストを受験される皆様及び保護者等の皆様へ",
+          "linkScore": 3,
+          "textScore": 4,
+          "isPdf": false
         }
       ],
       "errors": [],
@@ -6016,7 +6032,8 @@
         "https://www.ibaraki.ac.jp/admission/uploads/2026/12/2027suisen_kougaku.pdf",
         "https://www.ibaraki.ac.jp/admission/uploads/2026/12/2027suisen_kousenmon.pdf",
         "https://www.ibaraki.ac.jp/admission/uploads/2026/12/2027suisen_nougaku.pdf",
-        "https://www.ibaraki.ac.jp/admission/uploads/2026/12/2027suisen_nousenmon.pdf"
+        "https://www.ibaraki.ac.jp/admission/uploads/2026/12/2027suisen_nousenmon.pdf",
+        "https://www.ibaraki.ac.jp/m/uploads/2026/12/IBADAI_Finder_1.pdf"
       ],
       "ejuSnippets": [
         "文 Bahasa Indonesia Tiếng Việt 入試情報 各種支援 説明会・模擬授業等 合格者発表 受験者の方へ 更新情報 もっと見る すべて 募集要項 イベント すべて 募集要項 イベント 2026.12.04 令和９年度学校推薦型選抜の合格者を発表しました 2026.10.09 募集要項 令和９年度一般選抜及び私費外国人留学生選抜学生募集要項を公表しました 2026.09.10 募集要項 令和９年度学校推薦型選抜の学生募",
@@ -6076,7 +6093,7 @@
       "name": "岐阜大学",
       "nameJa": "岐阜大学",
       "domain": "https://www.gifu-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:03:06.173455+00:00",
+      "checkedAt": "2026-12-21T23:05:05.824040+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -6257,7 +6274,7 @@
       "name": "三重大学",
       "nameJa": "三重大学",
       "domain": "https://www.mie-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:03:32.042569+00:00",
+      "checkedAt": "2026-12-21T23:05:29.283528+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -6276,6 +6293,11 @@
           "score": 3
         },
         {
+          "url": "https://www.mie-u.ac.jp/news/university/2026/12/post-1581.html",
+          "text": "2026.12.21採用情報 「非常勤職員募集情報」を掲載しました",
+          "score": 3
+        },
+        {
           "url": "https://www.mie-u.ac.jp/news/university/2026/12/post-1580.html",
           "text": "2026.12.18採用情報 「教員募集情報」を掲載しました",
           "score": 3
@@ -6288,11 +6310,6 @@
         {
           "url": "https://www.mie-u.ac.jp/news/university/2026/12/post-1578.html",
           "text": "2026.12.18採用情報 「技能職員（常勤）募集」を掲載しました",
-          "score": 3
-        },
-        {
-          "url": "https://www.mie-u.ac.jp/news/university/2026/12/post-1577.html",
-          "text": "2026.12.15採用情報 「非常勤職員募集情報」を掲載しました",
           "score": 3
         }
       ],
@@ -6319,14 +6336,14 @@
           "isPdf": false
         },
         {
-          "url": "https://www.mie-u.ac.jp/news/university/2026/12/post-1580.html",
-          "text": "2026.12.18採用情報 「教員募集情報」を掲載しました",
+          "url": "https://www.mie-u.ac.jp/news/university/2026/12/post-1581.html",
+          "text": "2026.12.21採用情報 「非常勤職員募集情報」を掲載しました",
           "linkScore": 3,
           "textScore": 5,
           "isPdf": false
         },
         {
-          "url": "https://www.mie-u.ac.jp/news/university/2026/12/post-1579.html",
+          "url": "https://www.mie-u.ac.jp/news/university/2026/12/post-1580.html",
           "text": "2026.12.18採用情報 「教員募集情報」を掲載しました",
           "linkScore": 3,
           "textScore": 5,
@@ -6403,9 +6420,14 @@
       "name": "山形大学",
       "nameJa": "山形大学",
       "domain": "https://www.yamagata-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:03:54.020200+00:00",
+      "checkedAt": "2026-12-21T23:05:50.009758+00:00",
       "status": "ok",
       "topLinks": [
+        {
+          "url": "https://www.yamagata-u.ac.jp/jp/information/entrance/%E5%8F%97%E9%A8%93%E7%A5%A8%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%8C%E5%8F%AF%E8%83%BD%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%88%E7%A7%81%E8%B2%BB%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%95%99%E5%AD%A6%E7%94%9F%E5%85%A5%E8%A9%A6%EF%BC%88%E7%90%86%E5%AD%A6%E9%83%A8%E3%83%BB%E5%B7%A5%E5%AD%A6%E9%83%A8%E6%98%BC%E9%96%93%E3%82%B3%E3%83%BC%E3%82%B9%EF%BC%89%EF%BC%89/",
+          "text": "2026.12.21入試情報受験票のダウンロードが可能になりました（私費外国人留学生入試（理学部・工学部昼間コース））",
+          "score": 12
+        },
         {
           "url": "https://www.yamagata-u.ac.jp/jp/entrance/faculty/subject/",
           "text": "2026.12.14入試情報令和10年度（2028年度）私費外国人留学生入試評価方法等（R8.12.14追記）について",
@@ -6475,11 +6497,6 @@
           "url": "https://www.yamagata-u.ac.jp/jp/international/",
           "text": "国際交流・留学",
           "score": 3
-        },
-        {
-          "url": "https://www.yamagata-u.ac.jp/jp/information/important/20261006/",
-          "text": "2026.10.06令和９年度山形大学入学者選抜を小白川キャンパスで受験される皆さんへ（お願い）",
-          "score": 3
         }
       ],
       "candidatePages": [
@@ -6498,6 +6515,13 @@
           "isPdf": false
         },
         {
+          "url": "https://www.yamagata-u.ac.jp/jp/information/entrance/%E5%8F%97%E9%A8%93%E7%A5%A8%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%8C%E5%8F%AF%E8%83%BD%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%88%E7%A7%81%E8%B2%BB%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%95%99%E5%AD%A6%E7%94%9F%E5%85%A5%E8%A9%A6%EF%BC%88%E7%90%86%E5%AD%A6%E9%83%A8%E3%83%BB%E5%B7%A5%E5%AD%A6%E9%83%A8%E6%98%BC%E9%96%93%E3%82%B3%E3%83%BC%E3%82%B9%EF%BC%89%EF%BC%89/",
+          "text": "2026.12.21入試情報受験票のダウンロードが可能になりました（私費外国人留学生入試（理学部・工学部昼間コース））",
+          "linkScore": 12,
+          "textScore": 10,
+          "isPdf": false
+        },
+        {
           "url": "https://www.yamagata-u.ac.jp/jp/information/entrance/20260916_01/",
           "text": "2026.09.16受験票のダウンロードが可能になりました（私費外国人留学生入試（人文社会科学部））",
           "linkScore": 12,
@@ -6509,13 +6533,6 @@
           "text": "2026.12.11入試情報令和９年度学校推薦型選抜Ⅱ（教育学部）の志願状況を公表しました",
           "linkScore": 6,
           "textScore": 10,
-          "isPdf": false
-        },
-        {
-          "url": "https://www.yamagata-u.ac.jp/jp/life/dormitory/yonezawaboshu/",
-          "text": "2026.12.01お知らせ令和9年4月白楊寮入寮者募集について（システム創成工学科 学校推薦型選抜Ⅰ・社会人入試合格者対象）",
-          "linkScore": 6,
-          "textScore": 7,
           "isPdf": false
         }
       ],
@@ -6546,7 +6563,7 @@
         "入学者選抜要項・学生募集要項｜国立大学法人 山形大学 日本語 English メニュー 入試案内 新着情報 資料請求 アクセス イベントカレンダー お問い合わせ オンラインキャンパス サイトマップ 検索 山形大学基金 受験生の方 父母等の方 卒業生の方 地域・一般の方 企業・",
         "報の公表 イベントカレンダー 採用情報 調達情報 関連リンク 学内専用サイト サイトマップ メニューを閉じる ホーム > 入試案内 > 学部入試 > 入学者選抜要項・学生募集要項 入学者選抜要項・学生募集要項 令和９年度入学者選抜要項 令和９年度一般選抜学生募集要項 令和９年度総合型選抜学生募集要項 令和９年度社会人入試学生募集要項 令和９年度私費外国人留学生入試学生募集要項 令和９年度学校推薦型選抜学生募集要項 受験生のための山形大学ナビゲーションサイト 入試",
         "入学者選抜要項・学生募集要項｜国立大学法人 山形大学 日本語 English メニュー 入試案内 新着情報 資料請求 アクセス イベントカレンダー お問い合わせ オンラインキャンパス サイトマップ 検索 山形大学基金 受験生の方 父母等の方",
-        "受験票のダウンロードが可能になりました（私費外国人留学生入試（人文社会科学部））｜新着情報：入試情報｜国立大学法人 山形大学 日本語 English メニュー 入試案内 新着情報 資料請求 アクセス イベントカレンダー お問い合わせ オンラインキャンパス サイトマップ 検索 山形大学基金 受験生の方 父母等の"
+        "受験票のダウンロードが可能になりました（私費外国人留学生入試（理学部・工学部昼間コース））｜新着情報：入試情報｜国立大学法人 山形大学 日本語 English メニュー 入試案内 新着情報 資料請求 アクセス イベントカレンダー お問い合わせ オンラインキャンパス サイトマップ 検索 山形大学基金 受験生の方"
       ],
       "extractedScores": {
         "japanese": null,
@@ -6568,7 +6585,7 @@
           "pdfCount": 0
         },
         {
-          "url": "https://www.yamagata-u.ac.jp/jp/information/entrance/20260916_01/",
+          "url": "https://www.yamagata-u.ac.jp/jp/information/entrance/%E5%8F%97%E9%A8%93%E7%A5%A8%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%8C%E5%8F%AF%E8%83%BD%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%88%E7%A7%81%E8%B2%BB%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%95%99%E5%AD%A6%E7%94%9F%E5%85%A5%E8%A9%A6%EF%BC%88%E7%90%86%E5%AD%A6%E9%83%A8%E3%83%BB%E5%B7%A5%E5%AD%A6%E9%83%A8%E6%98%BC%E9%96%93%E3%82%B3%E3%83%BC%E3%82%B9%EF%BC%89%EF%BC%89/",
           "snippetCount": 3,
           "pdfCount": 0
         }
@@ -6597,13 +6614,18 @@
       "name": "前桥工科大学",
       "nameJa": "前橋工科大学",
       "domain": "https://www.maebashi-it.ac.jp/",
-      "checkedAt": "2026-12-20T20:04:31.860081+00:00",
+      "checkedAt": "2026-12-21T23:06:20.891510+00:00",
       "status": "ok",
       "topLinks": [
         {
           "url": "https://www.maebashi-it.ac.jp/examinee/admission/boshuyoko.html",
           "text": "学生募集要項",
           "score": 9
+        },
+        {
+          "url": "https://www.maebashi-it.ac.jp/examinee/info/admission/post_248.html",
+          "text": "令和９年度「群馬地区」大学入学共通テスト受験上の注意 及び 前橋工科大学駐車場案内図について",
+          "score": 6
         },
         {
           "url": "https://www.maebashi-it.ac.jp/examinee/admission/",
@@ -6667,11 +6689,6 @@
         },
         {
           "url": "https://www.maebashi-it.ac.jp/examinee/upload/ba3437698a12b823fe7c97349c28bd745f8fb0d6.pdf",
-          "text": "",
-          "score": 2
-        },
-        {
-          "url": "https://www.maebashi-it.ac.jp/examinee/upload/49d488f5343403fbadc4fc6431a9d461bdae065b.pdf",
           "text": "",
           "score": 2
         }
@@ -6791,7 +6808,7 @@
       "name": "东京电机大学",
       "nameJa": "東京電機大学",
       "domain": "https://www.dendai.ac.jp/",
-      "checkedAt": "2026-12-20T20:04:56.910601+00:00",
+      "checkedAt": "2026-12-21T23:06:44.215062+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -6972,7 +6989,7 @@
       "name": "工学院大学",
       "nameJa": "工学院大学",
       "domain": "https://www.kogakuin.ac.jp/",
-      "checkedAt": "2026-12-20T20:05:43.001551+00:00",
+      "checkedAt": "2026-12-21T23:07:25.917331+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7166,7 +7183,7 @@
       "name": "东京都市大学",
       "nameJa": "東京都市大学",
       "domain": "https://www.tcu.ac.jp/",
-      "checkedAt": "2026-12-20T20:06:16.211429+00:00",
+      "checkedAt": "2026-12-21T23:07:55.940707+00:00",
       "status": "fetch_failed",
       "topLinks": [],
       "candidatePages": [],
@@ -7194,7 +7211,7 @@
       "name": "成城大学",
       "nameJa": "成城大学",
       "domain": "https://www.seijo.ac.jp/",
-      "checkedAt": "2026-12-20T20:06:17.075511+00:00",
+      "checkedAt": "2026-12-21T23:07:56.738584+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7220,11 +7237,6 @@
         {
           "url": "https://www.instagram.com/seijo_admission/",
           "text": "",
-          "score": 3
-        },
-        {
-          "url": "https://www.seijo.ac.jp/exam/cvt4qu000001kf2r.html",
-          "text": "入試関連 2026.12.18 令和10（2028）年度 成城大学一般選抜における変更点について（予告）",
           "score": 3
         },
         {
@@ -7278,10 +7290,10 @@
           "isPdf": false
         },
         {
-          "url": "https://www.seijo.ac.jp/news/exam/index.html",
-          "text": "入試関連",
+          "url": "https://admission.seijo.ac.jp/demand/",
+          "text": "大学案内・資料請求",
           "linkScore": 3,
-          "textScore": 8,
+          "textScore": 9,
           "isPdf": false
         }
       ],
@@ -7357,7 +7369,7 @@
       "name": "南山大学",
       "nameJa": "南山大学",
       "domain": "https://www.nanzan-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:06:42.325869+00:00",
+      "checkedAt": "2026-12-21T23:08:20.945618+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7376,7 +7388,7 @@
           "score": 6
         },
         {
-          "url": "https://www.nanzan-u.ac.jp/admission/ippansenbatsu/",
+          "url": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/download.html",
           "text": "",
           "score": 3
         },
@@ -7391,11 +7403,6 @@
           "score": 3
         },
         {
-          "url": "https://www.nanzan-u.ac.jp/Menu/calendar/pdf/261214_christmas.pdf",
-          "text": "2026年度キリスト教センタークリスマスチャリティバザー",
-          "score": 2
-        },
-        {
           "url": "https://www.nanzan-u.ac.jp/Menu/calendar/pdf/260907_misa.pdf",
           "text": "2026年度後半期ミサ＠NANZAN",
           "score": 2
@@ -7403,10 +7410,10 @@
       ],
       "candidatePages": [
         {
-          "url": "https://www.nanzan-u.ac.jp/admission/ippansenbatsu/",
+          "url": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/download.html",
           "text": "",
           "linkScore": 3,
-          "textScore": 7,
+          "textScore": 10,
           "isPdf": false
         },
         {
@@ -7439,36 +7446,37 @@
         }
       ],
       "errors": [],
-      "bestAdmissionUrl": "https://www.nanzan-u.ac.jp/admission/ippansenbatsu/",
+      "bestAdmissionUrl": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/download.html",
       "pdfLinks": [
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/JamieDliezuze.pdf?240510",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/ChuckCrooks.pdf?240510",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/AndreasStenstr-m.pdf",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/TanyiTseung.pdf",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/TylerLeib.pdf",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/MarvinEil.pdf",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/LeungChiHoRay.pdf",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/50th_Abasov Aliagha.pdf",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/SuYuwen.pdf",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/MaChenWei.pdf",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/Jade.pdf",
-        "https://www.nanzan-u.ac.jp/cjs50th/pdf/Tina.pdf",
-        "https://www.nanzan-u.ac.jp/Menu/calendar/pdf/261214_christmas.pdf",
-        "https://www.nanzan-u.ac.jp/Menu/calendar/pdf/260907_misa.pdf"
+        "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/webshutsugan_2027.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/webshutsugan_sogo-suisen_2027.pdf",
+        "https://www.nanzan-u.ac.jp/admission/news/info/item/sougou_form_20260826.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sogo.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sougou_checklist.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sougou_form1.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sougou_form2.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sougou_form3.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sougou_form4.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sougou_formA.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sougou_rei.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sogo_shikaku_Q&A.pdf",
+        "https://www.nanzan-u.ac.jp/admission/news/info/item/260316_2027sogo.pdf",
+        "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027sogo_pre_Q&A.pdf"
       ],
       "ejuSnippets": [
-        "理工学部は2月10日のみ試験を実施します（第2志望制） 一般入試 2教科型 経済学部・経営学部 試験日は 2月9日・11日 の2日間。 「英語」と「数学」の2教科で受験できます。 経済学部・経営学部は、「英語」と「数学」の2教科で受験が可能です。 試験日が異なれば3教科型との併願も可能 です。ただし、1日に受験できるのは1学科（方式）です。 POINT 3 試験日が異なれば、 同一",
-        "見る 以下は、理工学部のデータサイエンス学科（第1志望）と、機械システム工学科（第2志望）、経営学科、経済学科で出願する場合の例です。 ※ 2教科型の『数学』の出題範囲には「数学B（数列）」「数学C(ベクトル)」を含みます。 試験日 2月9日 2月10日 2月11日 2月12日 学部 学科 方式 一般入試 経 営 経営 3 教",
-        "OINT 外国語学部英米学科のみ「外国語」試験においてリスニングテストを実施します。（他学科では実施しません。） 試験日ごとの科目難易度や地理歴史・数学における選択科目間の有利不利をなくすため、「中央値補正法」による得点調整を実施します。（一般入試 理工学部を除く） ※ 得点調整に関する詳細はこちら Q&Aはこちら 全学統一入試 [個別学力試験型] [共通テスト併用型]",
-        "英語の資格・検定試験スコアを 活用できる。（4月以降公開予定） --> 2日間実施! 試験日は、 2月6日・7日 の2日間。 1度の試験で複数学科を受験できる「全学統一入試」を2日間実施。南山大学の受験機会が広がります。 ※出願時に【文系選択】か【理系選択】のどちらかを選択し、受験します。 [個別学力試験型]と[共通テスト併用型]の併願も可能です。 POINT 1 2月6日",
-        "福岡 POINT 2・3 複数の学科を出願可能！両方式の併願もできる！ 文系選択 受験可能パターンを知ろう！ 個別学力試験は3教科（地理歴史・数学（60分）、国語（90分）、外国語（90分））で実施します。 個別学力試験型は、 個別学力試験の得点 のみで合否を判定します。 共通テスト併用型は、 個別学力試験の教科の得点と、大学共通テストの得点 で判定します。 ● が",
+        "＜出願期間＞ 2026年9月29日（火）～2026年10月5日（月） 要項 出願書類［所定用紙］ 出願書類［所定用紙⑥］ 記入例（志願者調書） 外国人留学生入学審査 ［本学受験型］［EJU利用型］ ＜出願期間＞ ［本学受験型］：2026年9月29日（火）～2026年10月5日（月） ［EJU利用型］：2026年10月28日（水）～2026年11月4日（水） 要項 出願書類［所定用紙］ 出願書類［所定用紙⑥］（本学受験型） 出願書類［所定用紙⑥］（EJU利用型） 記入例（志願者調書",
+        "格・検定試験活用型］ 2027年度入試対象となる資格・検定試験スコア 総合型入試 ［プレゼンテーション型］ 【人文学部キリスト教学科】【人文学部人類文化学科】【経済学部】【総合政策学部】【理工学部】【国際教養学部】 ＜出願期間＞ 第1次：2026年9月1日（火）～2026年9月7日（月） 第2次：2026年9月21日（月）～2026年9月29日（火） Q&A［プレゼンテーション型］",
+        "総合型入試 ［講義体験型］ 【人文学部日本文化学科】【理工学部電子情報工学科】【理工学部機械システム工学科】 ＜出願期間＞ 第1次：2026年9月1日（火）～2026年9月7日（月） 第2次：2026年9月21日（月）～2026年9月29日（火） Q&A［講義体験型］ 総合型",
+        "［本学受験型］［EJU利用型］",
+        "［EJU利用型］：2026年10月28日（水）～2026年11月4日（水）",
         "Q&A 学部・学科 学生生活 南山大学公式Webページ お問い合わせ キャンパスマップ 交通アクセス おすすめコンテンツ 受験生の皆様 大学案内誌 入試要項 入試情報 イベント 資料案内 Q&A 学部・学科 学生生活 南山大学公式サイト お問い合わせ キャンパスマップ 交通アクセス おすすめコンテンツ News 最新情報 ALL 入試 イベント その他 一覧へ イベ",
         "ったので、自分の家族のことも思い出しました。私がホームステイ先に滞在していたとき、長男はすでに東京の大学で勉強していて、次男は大学受験を控えていました。日常的な日本語を練習し、日本文化を内側から学ぶ素晴らしい機会でした。ホームステイを終えた後も連絡を取り合っています。正月にはよく彼らの家に招待され、数年前にイタリアに転勤になったときはお別れの夕食に招かれ、日本に帰国したときは真っ先に歓迎してくれました。",
         "での就職を希望する場合、その就職を促進するためにもっとできることをしたいと思っています。最後に、質の高い語学プログラムを開発してきた50年の経験を活かし、全国の日本語教師の育成に大きく貢献できることを夢見ています。文部科学省は日本で学ぶ留学生の数を拡大するという目標を設定しており、より十分な訓練を受けた専門的な語学教師の必要性が高まっています。南山大学のDNAである国際性を考えれば、この分野で他に類を見"
       ],
       "extractedScores": {
         "japanese": null,
-        "math": 150,
+        "math": null,
         "physics": null,
         "chemistry": null,
         "biology": null,
@@ -7476,9 +7484,9 @@
       },
       "extractedPages": [
         {
-          "url": "https://www.nanzan-u.ac.jp/admission/ippansenbatsu/",
+          "url": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/download.html",
           "snippetCount": 5,
-          "pdfCount": 0
+          "pdfCount": 20
         },
         {
           "url": "https://www.nanzan-u.ac.jp/admission/",
@@ -7493,16 +7501,16 @@
       ],
       "extractedPdfs": [
         {
-          "url": "https://www.nanzan-u.ac.jp/cjs50th/pdf/JamieDliezuze.pdf?240510",
-          "status": "ok",
-          "pagesParsed": 1,
+          "url": "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf",
+          "status": "failed",
+          "pagesParsed": 0,
           "snippetCount": 0,
-          "error": null
+          "error": "pdf_too_large"
         },
         {
-          "url": "https://www.nanzan-u.ac.jp/cjs50th/pdf/ChuckCrooks.pdf?240510",
+          "url": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/webshutsugan_2027.pdf",
           "status": "ok",
-          "pagesParsed": 1,
+          "pagesParsed": 20,
           "snippetCount": 0,
           "error": null
         }
@@ -7515,7 +7523,7 @@
       "name": "丰田工业大学",
       "nameJa": "豊田工業大学",
       "domain": "https://www.toyota-ti.ac.jp/",
-      "checkedAt": "2026-12-20T20:07:06.057013+00:00",
+      "checkedAt": "2026-12-21T23:08:43.147918+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7605,7 +7613,7 @@
         "r the English version. 入試情報 アドミッションポリシー 入試日程一覧 入学検定料 入試結果 受験・修学上の配慮 成績開示 入試Q&A --> 入試要項 工学部 一般選抜（一般入試） 一般選抜（大学入学共通テスト利用入試） 学校推薦型選抜（公募推薦入試） 学校推薦型選抜（指定校推薦入試） 特別選抜（社会人入試） 特別選抜（社会人入試【編入学】） 特別選抜（帰国生徒入試） 特別選抜（国際バカロレア入試） 特別選抜（外国政府派遣留学",
         "nts of National Chung Hsing University) 大学院（博士後期課程）Doctor Course 一般選抜（夏季/冬季） 社会人特別選抜（夏季/冬季） 留学生特別選抜（夏季/冬季） Applications to the Doctoral Program (English) 学校法人 トヨタ学園 豊田工業大学 工学部 大学院修士課程 大学院博士後期課程 〒468-8511 名古屋市天白区久方二丁目12番地1 交通アクセス キャンパスマップ T",
         "訪れ、学生にとっては自国の文化を見直す機会に、留学生や外国人研究員にとっては、本物の日本文化を知るきっかけとなることを狙います。 Support（随時） 日本語をほとんど話すことができない留学生や外国人研究員にとっての日本社会への窓口となるよう、iPlaza担当者や学生ボランティアがサポートを行います。 日本人学生による日本文化を紹介するイベントの開催や、日本語の教科書の貸し出し、外部の国際交流",
-        "k 2026-12-21 05:07:23.0 マイページ登録 My Page Registration ログイン Log in TOP Home 学生募集要項 事前準備 Advance Preparation お支払い方法 Payment Methods お問い合わせ Contact Us 個人情報の取り扱いについて Personal Information Handling Policy Menu マイページ登録",
+        "k 2026-12-22 08:09:00.0 マイページ登録 My Page Registration ログイン Log in TOP Home 学生募集要項 事前準備 Advance Preparation お支払い方法 Payment Methods お問い合わせ Contact Us 個人情報の取り扱いについて Personal Information Handling Policy Menu マイページ登録",
         "My Page Registration ログイン Log in TOP Home 学生募集要項 事前準備 Advance Preparation お支払い方法 Payment Methods お問い合わせ Contact Us 個人情報の取り扱いについて Personal Information Handling Policy 文字サイズ Font s",
         ", 1:00 AM to 6:00 AM Web出願利用手順 Step1 事前準備及び入試制度の確認 初めての方は、出願手続きをはじめる前に必ず下記をご確認ください。 入試内容については、学生募集要項もしくは学校ホームページでご確認ください。 > 事前準備はこちら > 学生募集要項はこちら ▼ Step2 マイページ登録 Web出願が初めての方は「マイページ登録」ボタンからマイページ登録をしてください。 > マイページ登録はこちら ▼ Step3 Web出願 「ログイン」ボタンより登録したマイページへ"
       ],
@@ -7651,148 +7659,14 @@
       "name": "琉球大学",
       "nameJa": "琉球大学",
       "domain": "https://www.u-ryukyu.ac.jp/",
-      "checkedAt": "2026-12-20T20:07:28.561795+00:00",
-      "status": "ok",
-      "topLinks": [
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/recruitment/",
-          "text": "募集要項・選抜要項・入試日程",
-          "score": 12
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/",
-          "text": "入試情報",
-          "score": 6
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/infomation/",
-          "text": "入試課からのお知らせ",
-          "score": 6
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/graduateschool/",
-          "text": "大学院入試情報",
-          "score": 6
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/fee/",
-          "text": "入学料・授業料等",
-          "score": 6
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/qa/",
-          "text": "入試Q &amp; A（随時更新中）",
-          "score": 6
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/passed/",
-          "text": "入試データ・過去問",
-          "score": 6
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/international/",
-          "text": "国際交流・留学",
-          "score": 3
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/aboutus/#anc-5",
-          "text": "教職員募集情報",
-          "score": 3
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/?page_id=95",
-          "text": "学部入試情報",
-          "score": 3
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/successfulapplicants/",
-          "text": "合格発表",
-          "score": 3
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/event/",
-          "text": "受験生向けイベント",
-          "score": 3
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/prospective/",
-          "text": "入学希望者へ",
-          "score": 3
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/ryudaiathome/",
-          "text": "RYUDAI@home",
-          "score": 3
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/aboutus/facultymember/",
-          "text": "教員募集(研究者等含む)",
-          "score": 3
-        }
-      ],
-      "candidatePages": [
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/recruitment/",
-          "text": "募集要項・選抜要項・入試日程",
-          "linkScore": 12,
-          "textScore": 12,
-          "isPdf": false
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/infomation/",
-          "text": "入試課からのお知らせ",
-          "linkScore": 6,
-          "textScore": 10,
-          "isPdf": false
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/fee/",
-          "text": "入学料・授業料等",
-          "linkScore": 6,
-          "textScore": 7,
-          "isPdf": false
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/",
-          "text": "入試情報",
-          "linkScore": 6,
-          "textScore": 0,
-          "isPdf": false
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/graduateschool/",
-          "text": "大学院入試情報",
-          "linkScore": 6,
-          "textScore": 0,
-          "isPdf": false
-        }
-      ],
+      "checkedAt": "2026-12-21T23:09:03.198833+00:00",
+      "status": "no_candidates",
+      "topLinks": [],
+      "candidatePages": [],
       "errors": [],
-      "bestAdmissionUrl": "https://www.u-ryukyu.ac.jp/admissions/recruitment/",
-      "pdfLinks": [
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2022/04/3604e62f36a8e54412f89484b760464d.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9nyushinittei.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/07/teisei.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/teisei2.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2024/05/R7chosa.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/R9shihi_notification.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2025/12/koseibouhou_shigan.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2024/03/27f048e4fd94eed6019e49b5ef18d878.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2024/03/02_2024SchoolFees.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2024/03/c7c6d9ca80e692a6116b4b6f0fee100b.pdf",
-        "https://www.u-ryukyu.ac.jp/wp-content/uploads/2024/09/HOW_TO_PAY_STUDENT_FEES_FROM_OVERSEAS.pdf"
-      ],
-      "ejuSnippets": [
-        "募集要項・選抜要項・入試日程 | 琉球大学 大学情報 学部・大学院等 入試情報 学生生活 研究・地域連携 国際交流・留学 公式SNS English MENU 寄附について お問い合わせ一覧 アクセス 琉球大学について 公開情報 規則集データベース 琉球大学の取り",
-        "組み 教職員募集情報 学部 大学院 センター等 入試情報 入試課からのお知らせ 大学院入試情報 学部入試情報 入学料・授業料等 募集要項・選抜要項・入試日程 合格発表 受験生向けイベント 入試Q & A（随時更新中） 入試データ・過去問 授業・カリキュラム 学生生活支援情報（免除・奨学金・寮等） 就職情報 学生生活に関する各種問い合わせ 卒業生等の各種証明書の発行手続きについて 琉球大学周辺の路線バス・コミュニテ",
-        "カイブ 大学情報 学部・大学院等 入試情報 学生生活 研究・地域連携 国際交流・留学 寄附について お問い合わせ一覧 アクセス 公式SNS ホーム 入試情報 募集要項・選抜要項・入試日程 募集要項・選抜要項・入試日程 募集要項、選抜要項、入試日程等を掲載しています。 学部 入試日程 インターネット出願について 入学者選抜要項 学生募集要項 編入学 大学院 お知らせ ・ 令和９年度一般選抜学生募集要項 を掲載しました。（202",
-        "インターネット上だけで完結するものではございませんのでご注意ください。 インターネット出願サイト 出願登録方法 よくある質問・お問い合わせ インターネット出願前には必ず学生募集要項をご確認ください。 入学者選抜要項 令和９（2027）年度 入学者選抜要項 （2026.08.14訂正） 令和９（2027）年度 入学者選抜要項の訂正について （2026.07.09掲載） 令和９（2027）年度 入学者選抜要項の訂正について② （2026.08.14掲載） 【参考】琉球大学入学",
-        "者選抜における調査書の活用について 紙媒体の入学者選抜要項は「 テレメール 」「 モバっちょ 」から資料請求予約が可能です。 学生募集要項 選抜区分 公表時期 参考：昨年度 令和９年度 総合型選抜 令和８(2026)年６月 令和８年度 総合型選抜 令和９年度 学校推薦型選抜Ⅰ 令和８(2026)年９月 令和８年度 学校推薦型選抜Ⅰ 令和９年度 学校推薦型選抜Ⅱ 令和８(2026)年９月",
-        "データベース 琉球大学の取り組み 教職員募集情報 学部 大学院 センター等 入試情報 入試課からのお知らせ 大学院入試情報 学部入試情報 入学料・授業料等 募集要項・選抜要項・入試日程 合格発表 受験生向けイベント 入試Q & A（随時更新中） 入試データ・過去問 授業・カリキュラム 学生生活支援情報（免除・奨学金・寮等） 就職情報 学生生活に関する各種問い合わせ 卒業生等の各種証明書の発行手続きについて 琉球大学周辺の路線バス・コミュニテ",
-        "ホーム 入試情報 入試課からのお知らせ 入試課からのお知らせ 入試課からのお知らせを掲載しています。入試の変更や予告については こちら をご覧ください。 令和９年度琉球大学入学者選抜試験（私費外国人留学生特別選抜）における第２段階選抜の実施について（通知） 令和8年熊本地震で被災された志願者への配慮について （2026.08.19） 【閲覧期間終了】令和8年度琉球大学入学試験個人成績開示について 「こども性暴力防止法」が2026年12月25日にスタートします ～性犯罪前科の有無の確認が求められる",
-        "タベース イベント 研究成果 お知らせ 教えて琉大LIFE 社会で活躍する琉大卒業生 サイトマップ 学部・大学院等 学部 大学院 センター等 入試情報 募集要項・選抜要項・入試日程 受験生向けイベント 入試データ・過去問 受験生向けイベント 入試Q & A（随時更新中） 学生生活 授業・カリキュラム 学生生活支援情報（免除・奨学金・寮等） 就職情報 学生生活に関する各種問い合わせ 卒業生等の各種証明書の発行手続きについて 研究・地域"
-      ],
+      "bestAdmissionUrl": null,
+      "pdfLinks": [],
+      "ejuSnippets": [],
       "extractedScores": {
         "japanese": null,
         "math": null,
@@ -7801,40 +7675,9 @@
         "biology": null,
         "japanWorld": null
       },
-      "extractedPages": [
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/recruitment/",
-          "snippetCount": 5,
-          "pdfCount": 6
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/infomation/",
-          "snippetCount": 3,
-          "pdfCount": 3
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/admissions/fee/",
-          "snippetCount": 2,
-          "pdfCount": 5
-        }
-      ],
-      "extractedPdfs": [
-        {
-          "url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2022/04/3604e62f36a8e54412f89484b760464d.pdf",
-          "status": "ok",
-          "pagesParsed": 1,
-          "snippetCount": 0,
-          "error": null
-        },
-        {
-          "url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9nyushinittei.pdf",
-          "status": "ok",
-          "pagesParsed": 2,
-          "snippetCount": 2,
-          "error": null
-        }
-      ],
-      "enrichStatus": "extracted"
+      "extractedPages": [],
+      "extractedPdfs": [],
+      "enrichStatus": "no_candidates"
     },
     {
       "id": "t8-54",
@@ -7842,7 +7685,7 @@
       "name": "北见工业大学",
       "nameJa": "北見工業大学",
       "domain": "https://www.kitami-it.ac.jp/",
-      "checkedAt": "2026-12-20T20:08:02.412794+00:00",
+      "checkedAt": "2026-12-21T23:09:05.122389+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7886,6 +7729,11 @@
           "score": 6
         },
         {
+          "url": "https://www.kitami-it.ac.jp/topics/962/",
+          "text": "3日間開催 2027.01.24 2027.01.26 一般選抜出願直前進学相談会 今年度に本学への出願を検討されている方や、受験を予定されている方を対象とした「出願直前進学相談会」をオンラインで開催します。 入試イベント 受験生対象 進学相談会",
+          "score": 6
+        },
+        {
           "url": "https://www.kitami-it.ac.jp/engineering-graduate/policy/admissions/",
           "text": "アドミッション・ポリシー",
           "score": 3
@@ -7913,11 +7761,6 @@
         {
           "url": "https://www.kitami-it.ac.jp/info/shonendo/",
           "text": "入学料・授業料",
-          "score": 3
-        },
-        {
-          "url": "https://www.kitami-it.ac.jp/admission_division/special/virtualcampus/",
-          "text": "バーチャルキャンパス",
           "score": 3
         }
       ],
@@ -8003,7 +7846,7 @@
       "name": "室兰工业大学",
       "nameJa": "室蘭工業大学",
       "domain": "https://www.muroran-it.ac.jp/",
-      "checkedAt": "2026-12-20T20:08:25.861429+00:00",
+      "checkedAt": "2026-12-21T23:09:27.083784+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8067,6 +7910,11 @@
           "score": 6
         },
         {
+          "url": "https://muroran-it.ac.jp/entrance/info/post-39675/",
+          "text": "2026.12.15 入試情報 大規模災害で被災した室蘭工業大学学部志願者への入学検定料免除措置について",
+          "score": 6
+        },
+        {
           "url": "https://muroran-it.ac.jp/entrance/info/post-39627/",
           "text": "2026.12.09 入試情報 令和9年度大学入学共通テストを室蘭工業大学で受験される方へ",
           "score": 6
@@ -8075,11 +7923,6 @@
           "url": "https://muroran-it.ac.jp/entrance/info/post-39607/",
           "text": "2026.12.04 入試情報 令和7年度編入学一般入試における出題ミスについて",
           "score": 6
-        },
-        {
-          "url": "https://muroran-it.ac.jp/guidance/president/greeting_entrance/",
-          "text": "入学宣誓式 告辞",
-          "score": 3
         }
       ],
       "candidatePages": [
@@ -8184,7 +8027,7 @@
       "name": "日本大学",
       "nameJa": "日本大学",
       "domain": "https://www.nihon-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:08:54.377041+00:00",
+      "checkedAt": "2026-12-21T23:09:53.160182+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8330,7 +8173,7 @@
       "name": "东洋大学",
       "nameJa": "東洋大学",
       "domain": "https://www.toyo.ac.jp/",
-      "checkedAt": "2026-12-20T20:09:15.601424+00:00",
+      "checkedAt": "2026-12-21T23:10:12.061798+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8409,7 +8252,7 @@
       "name": "驹泽大学",
       "nameJa": "駒澤大学",
       "domain": "https://www.komazawa-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:09:26.459116+00:00",
+      "checkedAt": "2026-12-21T23:10:21.664968+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8603,7 +8446,7 @@
       "name": "专修大学",
       "nameJa": "専修大学",
       "domain": "https://www.senshu-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:09:52.576282+00:00",
+      "checkedAt": "2026-12-21T23:10:45.262949+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8649,7 +8492,7 @@
       "name": "京都产业大学",
       "nameJa": "京都産業大学",
       "domain": "https://www.kyoto-su.ac.jp/",
-      "checkedAt": "2026-12-20T20:09:57.170149+00:00",
+      "checkedAt": "2026-12-21T23:10:49.601743+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8843,7 +8686,7 @@
       "name": "近畿大学",
       "nameJa": "近畿大学",
       "domain": "https://www.kindai.ac.jp/",
-      "checkedAt": "2026-12-20T20:10:38.025853+00:00",
+      "checkedAt": "2026-12-21T23:11:26.885134+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8869,6 +8712,11 @@
         {
           "url": "https://www.kindai.ac.jp/about-kindai/social-activity/demonstration-experiment/",
           "text": "【関係者各位】近畿大学実証実験プロジェクト募集について",
+          "score": 3
+        },
+        {
+          "url": "https://kindaipicks.com/article/003494",
+          "text": "留学生が古武道や弓道など、10種以上の武道を体験！近大の武道プログラム...",
           "score": 3
         },
         {
@@ -8908,6 +8756,13 @@
           "isPdf": false
         },
         {
+          "url": "https://kindaipicks.com/article/003494",
+          "text": "留学生が古武道や弓道など、10種以上の武道を体験！近大の武道プログラム...",
+          "linkScore": 3,
+          "textScore": 6,
+          "isPdf": false
+        },
+        {
           "url": "https://www.kindai.ac.jp/news-pr/important/2026/10/052057.html",
           "text": "【受験生の方へ】令和9年度 入学試験 出願速報（出願状況）・受験番号・合否照会（合格発表）",
           "linkScore": 6,
@@ -8920,13 +8775,6 @@
           "linkScore": 6,
           "textScore": 4,
           "isPdf": false
-        },
-        {
-          "url": "https://www.kindai.ac.jp/news-pr/important/_upload/261117.pdf",
-          "text": "令和9年度 総合型選抜入学試験における実施ミスについて",
-          "linkScore": 5,
-          "textScore": 3,
-          "isPdf": true
         }
       ],
       "errors": [],
@@ -8967,8 +8815,8 @@
           "pdfCount": 2
         },
         {
-          "url": "https://www.kindai.ac.jp/news-pr/important/2026/10/052057.html",
-          "snippetCount": 0,
+          "url": "https://kindaipicks.com/article/003494",
+          "snippetCount": 3,
           "pdfCount": 0
         }
       ],
@@ -8996,7 +8844,7 @@
       "name": "甲南大学",
       "nameJa": "甲南大学",
       "domain": "https://www.konan-u.ac.jp/",
-      "checkedAt": "2026-12-20T20:11:01.829537+00:00",
+      "checkedAt": "2026-12-21T23:11:50.681829+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -9184,7 +9032,7 @@
       "name": "龙谷大学",
       "nameJa": "龍谷大学",
       "domain": "https://www.ryukoku.ac.jp/",
-      "checkedAt": "2026-12-20T20:11:31.971362+00:00",
+      "checkedAt": "2026-12-21T23:12:20.797973+00:00",
       "status": "ok",
       "topLinks": [
         {

@@ -1,10 +1,10 @@
 {
   "total": 63,
-  "extracted": 55,
+  "extracted": 54,
   "linksOnly": 2,
-  "failed": 6,
-  "withPdf": 49,
-  "withPdfParsed": 30,
+  "failed": 7,
+  "withPdf": 48,
+  "withPdfParsed": 29,
   "withScores": 13,
-  "updatedAtLocal": "2026-12-21 04:12:00"
+  "updatedAtLocal": "2026-12-22 07:12:46"
 }
