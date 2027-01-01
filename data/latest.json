@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T22:06:33.955607+00:00",
-  "updatedAtLocal": "2027-01-01 06:06:33",
+  "updatedAt": "2027-01-01T22:21:26.204859+00:00",
+  "updatedAtLocal": "2027-01-02 06:21:26",
   "timezone": "Asia/Shanghai",
   "summary": {
     "total": 63,
@@ -18,7 +18,7 @@
       "name": "东京科学大学",
       "nameJa": "東京科学大学",
       "domain": "https://www.isct.ac.jp/",
-      "checkedAt": "2026-12-31T21:42:49.996452+00:00",
+      "checkedAt": "2027-01-01T21:57:33.933351+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -115,7 +115,7 @@
       "name": "一桥大学",
       "nameJa": "一橋大学",
       "domain": "https://www.hit-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:43:04.602305+00:00",
+      "checkedAt": "2027-01-01T21:57:49.256477+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -220,7 +220,7 @@
       "name": "大阪大学",
       "nameJa": "大阪大学",
       "domain": "https://www.osaka-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:43:34.612432+00:00",
+      "checkedAt": "2027-01-01T21:58:18.345222+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -283,7 +283,7 @@
       "name": "早稻田大学",
       "nameJa": "早稲田大学",
       "domain": "https://www.waseda.jp/",
-      "checkedAt": "2026-12-31T21:43:44.067700+00:00",
+      "checkedAt": "2027-01-01T21:58:28.507186+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -331,7 +331,7 @@
       "name": "庆应义塾大学",
       "nameJa": "慶應義塾大学",
       "domain": "https://www.keio.ac.jp/",
-      "checkedAt": "2026-12-31T21:43:47.449485+00:00",
+      "checkedAt": "2027-01-01T21:58:32.526518+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -459,7 +459,7 @@
       "name": "东北大学",
       "nameJa": "東北大学",
       "domain": "https://www.tohoku.ac.jp/",
-      "checkedAt": "2026-12-31T21:44:01.964436+00:00",
+      "checkedAt": "2027-01-01T21:58:47.734372+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -636,7 +636,7 @@
       "name": "名古屋大学",
       "nameJa": "名古屋大学",
       "domain": "https://www.nagoya-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:44:34.086956+00:00",
+      "checkedAt": "2027-01-01T21:59:20.987989+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -768,7 +768,7 @@
       "name": "九州大学",
       "nameJa": "九州大学",
       "domain": "https://www.kyushu-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:44:54.093649+00:00",
+      "checkedAt": "2027-01-01T21:59:43.253331+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -962,7 +962,7 @@
       "name": "北海道大学",
       "nameJa": "北海道大学",
       "domain": "https://www.hokudai.ac.jp/",
-      "checkedAt": "2026-12-31T21:45:28.415921+00:00",
+      "checkedAt": "2027-01-01T22:00:16.633751+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1156,7 +1156,7 @@
       "name": "神户大学",
       "nameJa": "神戸大学",
       "domain": "https://www.kobe-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:45:51.271005+00:00",
+      "checkedAt": "2027-01-01T22:00:40.172232+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1342,7 +1342,7 @@
       "name": "上智大学",
       "nameJa": "上智大学",
       "domain": "https://www.sophia.ac.jp/",
-      "checkedAt": "2026-12-31T21:46:19.124439+00:00",
+      "checkedAt": "2027-01-01T22:01:10.078604+00:00",
       "status": "no_candidates",
       "topLinks": [],
       "candidatePages": [],
@@ -1368,7 +1368,7 @@
       "name": "国际基督教大学",
       "nameJa": "国際基督教大学",
       "domain": "https://www.icu.ac.jp/",
-      "checkedAt": "2026-12-31T21:46:20.397766+00:00",
+      "checkedAt": "2027-01-01T22:01:11.705456+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1559,7 +1559,7 @@
       "name": "筑波大学",
       "nameJa": "筑波大学",
       "domain": "https://www.tsukuba.ac.jp/",
-      "checkedAt": "2026-12-31T21:46:41.954752+00:00",
+      "checkedAt": "2027-01-01T22:01:32.970542+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1746,7 +1746,7 @@
       "name": "横滨国立大学",
       "nameJa": "横浜国立大学",
       "domain": "https://www.yokohama-nu.ac.jp/",
-      "checkedAt": "2026-12-31T21:47:03.979719+00:00",
+      "checkedAt": "2027-01-01T22:01:56.989041+00:00",
       "status": "fetch_failed",
       "topLinks": [],
       "candidatePages": [],
@@ -1774,7 +1774,7 @@
       "name": "千叶大学",
       "nameJa": "千葉大学",
       "domain": "https://www.chiba-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:47:04.731497+00:00",
+      "checkedAt": "2027-01-01T22:01:57.638950+00:00",
       "status": "fetch_failed",
       "topLinks": [],
       "candidatePages": [],
@@ -1802,7 +1802,7 @@
       "name": "东京理科大学",
       "nameJa": "東京理科大学",
       "domain": "https://www.tus.ac.jp/",
-      "checkedAt": "2026-12-31T21:47:06.125095+00:00",
+      "checkedAt": "2027-01-01T22:01:59.143244+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -1984,7 +1984,7 @@
       "name": "明治大学",
       "nameJa": "明治大学",
       "domain": "https://www.meiji.ac.jp/",
-      "checkedAt": "2026-12-31T21:47:21.868528+00:00",
+      "checkedAt": "2027-01-01T22:02:19.280941+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2125,7 +2125,7 @@
       "name": "电气通信大学",
       "nameJa": "電気通信大学",
       "domain": "https://www.u-ec.ac.jp/",
-      "checkedAt": "2026-12-31T21:47:36.469972+00:00",
+      "checkedAt": "2027-01-01T22:02:37.077350+00:00",
       "status": "fetch_failed",
       "topLinks": [],
       "candidatePages": [],
@@ -2153,7 +2153,7 @@
       "name": "东京农工大学",
       "nameJa": "東京農工大学",
       "domain": "https://www.tuat.ac.jp/",
-      "checkedAt": "2026-12-31T21:47:37.193938+00:00",
+      "checkedAt": "2027-01-01T22:02:37.754135+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2332,7 +2332,7 @@
       "name": "名古屋工业大学",
       "nameJa": "名古屋工業大学",
       "domain": "https://www.nitech.ac.jp/",
-      "checkedAt": "2026-12-31T21:48:01.931840+00:00",
+      "checkedAt": "2027-01-01T22:03:06.014215+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2505,7 +2505,7 @@
       "name": "京都工艺纤维大学",
       "nameJa": "京都工芸繊維大学",
       "domain": "https://www.kit.ac.jp/",
-      "checkedAt": "2026-12-31T21:48:26.585360+00:00",
+      "checkedAt": "2027-01-01T22:03:29.573466+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2699,7 +2699,7 @@
       "name": "广岛大学",
       "nameJa": "広島大学",
       "domain": "https://www.hiroshima-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:49:20.530966+00:00",
+      "checkedAt": "2027-01-01T22:04:27.099370+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -2883,7 +2883,7 @@
       "name": "冈山大学",
       "nameJa": "岡山大学",
       "domain": "https://www.okayama-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:49:39.804773+00:00",
+      "checkedAt": "2027-01-01T22:04:42.795964+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3025,7 +3025,7 @@
       "name": "金泽大学",
       "nameJa": "金沢大学",
       "domain": "https://www.kanazawa-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:50:02.940730+00:00",
+      "checkedAt": "2027-01-01T22:05:05.801979+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3165,7 +3165,7 @@
       "name": "青山学院大学",
       "nameJa": "青山学院大学",
       "domain": "https://www.aoyama.ac.jp/",
-      "checkedAt": "2026-12-31T21:50:27.280188+00:00",
+      "checkedAt": "2027-01-01T22:05:30.758804+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3292,7 +3292,7 @@
       "name": "立教大学",
       "nameJa": "立教大学",
       "domain": "https://www.rikkyo.ac.jp/",
-      "checkedAt": "2026-12-31T21:50:52.830235+00:00",
+      "checkedAt": "2027-01-01T22:05:56.682414+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3433,7 +3433,7 @@
       "name": "中央大学",
       "nameJa": "中央大学",
       "domain": "https://www.chuo-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:51:10.164754+00:00",
+      "checkedAt": "2027-01-01T22:06:17.514681+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3593,7 +3593,7 @@
       "name": "法政大学",
       "nameJa": "法政大学",
       "domain": "https://www.hosei.ac.jp/",
-      "checkedAt": "2026-12-31T21:51:35.139599+00:00",
+      "checkedAt": "2027-01-01T22:06:44.271591+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3731,7 +3731,7 @@
       "name": "同志社大学",
       "nameJa": "同志社大学",
       "domain": "https://www.doshisha.ac.jp/",
-      "checkedAt": "2026-12-31T21:51:58.718360+00:00",
+      "checkedAt": "2027-01-01T22:07:10.022423+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -3904,7 +3904,7 @@
       "name": "立命馆大学",
       "nameJa": "立命館大学",
       "domain": "https://www.ritsumei.ac.jp/",
-      "checkedAt": "2026-12-31T21:52:23.692150+00:00",
+      "checkedAt": "2027-01-01T22:07:39.578013+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4068,7 +4068,7 @@
       "name": "埼玉大学",
       "nameJa": "埼玉大学",
       "domain": "https://www.saitama-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:52:54.299154+00:00",
+      "checkedAt": "2027-01-01T22:08:12.858280+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4249,7 +4249,7 @@
       "name": "静冈大学",
       "nameJa": "静岡大学",
       "domain": "https://www.shizuoka.ac.jp/",
-      "checkedAt": "2026-12-31T21:53:17.671963+00:00",
+      "checkedAt": "2027-01-01T22:08:36.270014+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4443,7 +4443,7 @@
       "name": "新潟大学",
       "nameJa": "新潟大学",
       "domain": "https://www.niigata-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:54:33.397037+00:00",
+      "checkedAt": "2027-01-01T22:09:01.959959+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4607,7 +4607,7 @@
       "name": "信州大学",
       "nameJa": "信州大学",
       "domain": "https://www.shinshu-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:55:02.163050+00:00",
+      "checkedAt": "2027-01-01T22:09:30.165897+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4779,7 +4779,7 @@
       "name": "熊本大学",
       "nameJa": "熊本大学",
       "domain": "https://www.kumamoto-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:55:25.570413+00:00",
+      "checkedAt": "2027-01-01T22:09:54.653730+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -4862,8 +4862,8 @@
         "https://www.kumamoto-u.ac.jp/kokusaikouryuu/whatsnew-file/rc_ryugaku_photo_gallery_faculty20261222.pdf"
       ],
       "ejuSnippets": [
-        "お知らせ 熊本駅・博多駅でデジタルサイネージ広告を掲出します 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.11.25 お知らせ イベント 学生の交流と共創を育む空間に「室町ケミカルラウンジ」― 多言語文化総合教育棟のネーミングライツ契約を締結 2026.12.21 お知らせ 「自分の可能性を広げる学び」―共創学環の学生が「",
-        "お知らせ 熊本駅・博多駅でデジタルサイネージ広告を掲出します 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.11.25 お知らせ イベント 学生の交流と共創を育む空間に「室町ケミカルラウンジ」― 多言語文化総合教育棟のネーミングライツ契約を締結 2026.11.25 お知らせ イベント 学生の交流と共創を育む空間に「室",
+        "お知らせ 熊本駅・博多駅でデジタルサイネージ広告を掲出します 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.11.25 イベント お知らせ 学生の交流と共創を育む空間に「室町ケミカルラウンジ」― 多言語文化総合教育棟のネーミングライツ契約を締結 2026.12.21 お知らせ 「自分の可能性を広げる学び」―共創学環の学生が「",
+        "お知らせ 熊本駅・博多駅でデジタルサイネージ広告を掲出します 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.11.25 イベント お知らせ 学生の交流と共創を育む空間に「室町ケミカルラウンジ」― 多言語文化総合教育棟のネーミングライツ契約を締結 2026.11.25 イベント お知らせ 学生の交流と共創を育む空間に「室",
         "学研修特別課程（全学プログラム）」に共創学環の一期生7名が参加しました！ 2026.11.30 お知らせ 入試 令和９年度熊本大学 一般選抜（前期日程） ,および総合型選抜Ⅰ（私費外国人留学生,帰国生徒入試）学生募集要項の公表について 2026.08.31 お知らせ 入試 【申込期限：9/10まで！】令和９（2027）年度 熊本大学共創学環入学者選抜 総合型選抜Ⅰ「Kumamoto 探究入試」地域課題解決セミナー及びグローバル課題解決セミナーについて 2026.07.17",
         "お知らせ 入試 【募集要項公表】令和９（2027）年度 熊本大学共創学環 総合型選抜Ⅰ・Ⅱ（Kumamoto探究入試、国際バカロレア入試、海外在住者入試）の学生募集要項を公表しました 2026.07.03 お知らせ 入試 令和９（2027）年度 熊本大学共創学環入学者選抜 総合型選抜Ⅰ「Kumamoto 探究入試」について 2026.06.10 お知らせ 入試 令和9年度（2027年度）熊本大学入学者選抜要項の公表 お知らせ一覧",
         "先リンク ※何度でも応募できます。 ※人物が写っている写真については、被写体本人の了承を得たうえで応募してください。 ※その他の応募条件・注意事項については、Moodleに掲載している募集要項をご確認ください。 【教職員向け・教職員が見た世界】 海外出張や研修、留学、国際交流などで訪れた国や地域で、印象に残った風景や出来事はありませんか？ 現地の大学の様子、美しい街並み、食文化、ちょっと驚いた出来事など、皆様が海外で出会った一場面を、ぜひ学生たちにも紹介してください。 過去に撮影した写真",
@@ -4920,7 +4920,7 @@
       "name": "九州工业大学",
       "nameJa": "九州工業大学",
       "domain": "https://www.kyutech.ac.jp/",
-      "checkedAt": "2026-12-31T21:55:51.846860+00:00",
+      "checkedAt": "2027-01-01T22:10:18.307677+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5094,7 +5094,7 @@
       "name": "芝浦工业大学",
       "nameJa": "芝浦工業大学",
       "domain": "https://www.shibaura-it.ac.jp/",
-      "checkedAt": "2026-12-31T21:56:16.761545+00:00",
+      "checkedAt": "2027-01-01T22:10:45.831461+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5228,7 +5228,7 @@
       "name": "学习院大学",
       "nameJa": "学習院大学",
       "domain": "https://www.gakushuin.ac.jp/",
-      "checkedAt": "2026-12-31T21:56:34.032688+00:00",
+      "checkedAt": "2027-01-01T22:11:06.468548+00:00",
       "status": "no_candidates",
       "topLinks": [],
       "candidatePages": [],
@@ -5254,7 +5254,7 @@
       "name": "关西大学",
       "nameJa": "関西大学",
       "domain": "https://www.kansai-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:56:35.810733+00:00",
+      "checkedAt": "2027-01-01T22:11:08.588489+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5442,7 +5442,7 @@
       "name": "关西学院大学",
       "nameJa": "関西学院大学",
       "domain": "https://www.kwansei.ac.jp/",
-      "checkedAt": "2026-12-31T21:57:06.114641+00:00",
+      "checkedAt": "2027-01-01T22:11:39.332311+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5628,7 +5628,7 @@
       "name": "宇都宫大学",
       "nameJa": "宇都宮大学",
       "domain": "https://www.utsunomiya-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:57:25.195531+00:00",
+      "checkedAt": "2027-01-01T22:12:00.456663+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5822,7 +5822,7 @@
       "name": "茨城大学",
       "nameJa": "茨城大学",
       "domain": "https://www.ibaraki.ac.jp/",
-      "checkedAt": "2026-12-31T21:57:49.368279+00:00",
+      "checkedAt": "2027-01-01T22:12:25.632544+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -5964,7 +5964,7 @@
       "name": "岐阜大学",
       "nameJa": "岐阜大学",
       "domain": "https://www.gifu-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:58:23.111297+00:00",
+      "checkedAt": "2027-01-01T22:13:00.158044+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -6145,7 +6145,7 @@
       "name": "三重大学",
       "nameJa": "三重大学",
       "domain": "https://www.mie-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:58:49.332727+00:00",
+      "checkedAt": "2027-01-01T22:13:26.435183+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -6286,7 +6286,7 @@
       "name": "山形大学",
       "nameJa": "山形大学",
       "domain": "https://www.yamagata-u.ac.jp/",
-      "checkedAt": "2026-12-31T21:59:09.414175+00:00",
+      "checkedAt": "2027-01-01T22:13:46.865850+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -6480,7 +6480,7 @@
       "name": "前桥工科大学",
       "nameJa": "前橋工科大学",
       "domain": "https://www.maebashi-it.ac.jp/",
-      "checkedAt": "2026-12-31T21:59:41.378401+00:00",
+      "checkedAt": "2027-01-01T22:14:17.270855+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -6674,7 +6674,7 @@
       "name": "东京电机大学",
       "nameJa": "東京電機大学",
       "domain": "https://www.dendai.ac.jp/",
-      "checkedAt": "2026-12-31T22:00:08.358127+00:00",
+      "checkedAt": "2027-01-01T22:14:43.223971+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -6855,7 +6855,7 @@
       "name": "工学院大学",
       "nameJa": "工学院大学",
       "domain": "https://www.kogakuin.ac.jp/",
-      "checkedAt": "2026-12-31T22:00:55.616919+00:00",
+      "checkedAt": "2027-01-01T22:15:33.555366+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7049,7 +7049,7 @@
       "name": "东京都市大学",
       "nameJa": "東京都市大学",
       "domain": "https://www.tcu.ac.jp/",
-      "checkedAt": "2026-12-31T22:01:26.791653+00:00",
+      "checkedAt": "2027-01-01T22:16:05.626185+00:00",
       "status": "fetch_failed",
       "topLinks": [],
       "candidatePages": [],
@@ -7077,7 +7077,7 @@
       "name": "成城大学",
       "nameJa": "成城大学",
       "domain": "https://www.seijo.ac.jp/",
-      "checkedAt": "2026-12-31T22:01:27.801884+00:00",
+      "checkedAt": "2027-01-01T22:16:06.504121+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7234,7 +7234,7 @@
       "name": "南山大学",
       "nameJa": "南山大学",
       "domain": "https://www.nanzan-u.ac.jp/",
-      "checkedAt": "2026-12-31T22:01:53.030854+00:00",
+      "checkedAt": "2027-01-01T22:16:32.304133+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7393,7 +7393,7 @@
       "name": "丰田工业大学",
       "nameJa": "豊田工業大学",
       "domain": "https://www.toyota-ti.ac.jp/",
-      "checkedAt": "2026-12-31T22:02:17.632246+00:00",
+      "checkedAt": "2027-01-01T22:16:57.668490+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7478,7 +7478,7 @@
         "r the English version. 入試情報 アドミッションポリシー 入試日程一覧 入学検定料 入試結果 受験・修学上の配慮 成績開示 入試Q&A --> 入試要項 工学部 一般選抜（一般入試） 一般選抜（大学入学共通テスト利用入試） 学校推薦型選抜（公募推薦入試） 学校推薦型選抜（指定校推薦入試） 特別選抜（社会人入試） 特別選抜（社会人入試【編入学】） 特別選抜（帰国生徒入試） 特別選抜（国際バカロレア入試） 特別選抜（外国政府派遣留学",
         "nts of National Chung Hsing University) 大学院（博士後期課程）Doctor Course 一般選抜（夏季/冬季） 社会人特別選抜（夏季/冬季） 留学生特別選抜（夏季/冬季） Applications to the Doctoral Program (English) 学校法人 トヨタ学園 豊田工業大学 工学部 大学院修士課程 大学院博士後期課程 〒468-8511 名古屋市天白区久方二丁目12番地1 交通アクセス キャンパスマップ T",
         "訪れ、学生にとっては自国の文化を見直す機会に、留学生や外国人研究員にとっては、本物の日本文化を知るきっかけとなることを狙います。 Support（随時） 日本語をほとんど話すことができない留学生や外国人研究員にとっての日本社会への窓口となるよう、iPlaza担当者や学生ボランティアがサポートを行います。 日本人学生による日本文化を紹介するイベントの開催や、日本語の教科書の貸し出し、外部の国際交流",
-        "k 2027-01-01 07:02:34.0 マイページ登録 My Page Registration ログイン Log in TOP Home 学生募集要項 事前準備 Advance Preparation お支払い方法 Payment Methods お問い合わせ Contact Us 個人情報の取り扱いについて Personal Information Handling Policy Menu マイページ登録",
+        "k 2027-01-02 07:17:16.0 マイページ登録 My Page Registration ログイン Log in TOP Home 学生募集要項 事前準備 Advance Preparation お支払い方法 Payment Methods お問い合わせ Contact Us 個人情報の取り扱いについて Personal Information Handling Policy Menu マイページ登録",
         "My Page Registration ログイン Log in TOP Home 学生募集要項 事前準備 Advance Preparation お支払い方法 Payment Methods お問い合わせ Contact Us 個人情報の取り扱いについて Personal Information Handling Policy 文字サイズ Font s",
         "during this period. Web出願利用手順 Step1 事前準備及び入試制度の確認 初めての方は、出願手続きをはじめる前に必ず下記をご確認ください。 入試内容については、学生募集要項もしくは学校ホームページでご確認ください。 > 事前準備はこちら > 学生募集要項はこちら ▼ Step2 マイページ登録 Web出願が初めての方は「マイページ登録」ボタンからマイページ登録をしてください。 > マイページ登録はこちら ▼ Step3 Web出願 「ログイン」ボタンより登録したマイページへ"
       ],
@@ -7524,7 +7524,7 @@
       "name": "琉球大学",
       "nameJa": "琉球大学",
       "domain": "https://www.u-ryukyu.ac.jp/",
-      "checkedAt": "2026-12-31T22:02:37.097092+00:00",
+      "checkedAt": "2027-01-01T22:17:20.319879+00:00",
       "status": "no_candidates",
       "topLinks": [],
       "candidatePages": [],
@@ -7550,7 +7550,7 @@
       "name": "北见工业大学",
       "nameJa": "北見工業大学",
       "domain": "https://www.kitami-it.ac.jp/",
-      "checkedAt": "2026-12-31T22:02:39.289638+00:00",
+      "checkedAt": "2027-01-01T22:17:22.724535+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7711,7 +7711,7 @@
       "name": "室兰工业大学",
       "nameJa": "室蘭工業大学",
       "domain": "https://www.muroran-it.ac.jp/",
-      "checkedAt": "2026-12-31T22:03:02.857576+00:00",
+      "checkedAt": "2027-01-01T22:17:47.054207+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -7892,7 +7892,7 @@
       "name": "日本大学",
       "nameJa": "日本大学",
       "domain": "https://www.nihon-u.ac.jp/",
-      "checkedAt": "2026-12-31T22:03:31.200044+00:00",
+      "checkedAt": "2027-01-01T22:18:16.773753+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8038,7 +8038,7 @@
       "name": "东洋大学",
       "nameJa": "東洋大学",
       "domain": "https://www.toyo.ac.jp/",
-      "checkedAt": "2026-12-31T22:03:57.277659+00:00",
+      "checkedAt": "2027-01-01T22:18:40.582267+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8117,7 +8117,7 @@
       "name": "驹泽大学",
       "nameJa": "駒澤大学",
       "domain": "https://www.komazawa-u.ac.jp/",
-      "checkedAt": "2026-12-31T22:04:07.446249+00:00",
+      "checkedAt": "2027-01-01T22:18:51.108629+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8311,7 +8311,7 @@
       "name": "专修大学",
       "nameJa": "専修大学",
       "domain": "https://www.senshu-u.ac.jp/",
-      "checkedAt": "2026-12-31T22:04:32.704369+00:00",
+      "checkedAt": "2027-01-01T22:19:18.947700+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8357,7 +8357,7 @@
       "name": "京都产业大学",
       "nameJa": "京都産業大学",
       "domain": "https://www.kyoto-su.ac.jp/",
-      "checkedAt": "2026-12-31T22:04:37.443214+00:00",
+      "checkedAt": "2027-01-01T22:19:23.786380+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8551,7 +8551,7 @@
       "name": "近畿大学",
       "nameJa": "近畿大学",
       "domain": "https://www.kindai.ac.jp/",
-      "checkedAt": "2026-12-31T22:05:18.526160+00:00",
+      "checkedAt": "2027-01-01T22:20:07.351858+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8702,7 +8702,7 @@
       "name": "甲南大学",
       "nameJa": "甲南大学",
       "domain": "https://www.konan-u.ac.jp/",
-      "checkedAt": "2026-12-31T22:05:37.169558+00:00",
+      "checkedAt": "2027-01-01T22:20:27.987381+00:00",
       "status": "ok",
       "topLinks": [
         {
@@ -8890,7 +8890,7 @@
       "name": "龙谷大学",
       "nameJa": "龍谷大学",
       "domain": "https://www.ryukoku.ac.jp/",
-      "checkedAt": "2026-12-31T22:06:05.977126+00:00",
+      "checkedAt": "2027-01-01T22:20:57.873471+00:00",
       "status": "ok",
       "topLinks": [
         {
